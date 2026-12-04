@@ -1,5 +1,4 @@
 {
-  "folder": "m3spTiZDCatlbbar",
   "name": "SUPRAMAXZILLA",
   "type": "character",
   "img": "assets/Heroes/Art/anon/heroes/senKi/SUPRAMAXZILLA-Fullview.webp",
@@ -293,10 +292,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795887444614,
-            "modifiedTime": 1795887444614,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -307,21 +306,19 @@
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795887444614,
-        "modifiedTime": 1795888675901,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "_id": "tKjneZJvlrhfC94W",
-      "sort": 0
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "agHIudcFkLwSAOHc",
@@ -397,10 +394,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795887444614,
-            "modifiedTime": 1795887444614,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -411,21 +408,19 @@
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795887444614,
-        "modifiedTime": 1795890945208,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "_id": "ubXr5RXwb0Qsowi1",
-      "sort": 0
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "name": "Grandpas (Relationship)",
@@ -438,21 +433,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "flags": {},
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795887444614,
-        "modifiedTime": 1795887444614,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -466,21 +460,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "flags": {},
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795887444614,
-        "modifiedTime": 1795887444614,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -498,21 +491,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "flags": {},
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795887444614,
-        "modifiedTime": 1795887444614,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -528,20 +520,19 @@
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795887601432,
-        "modifiedTime": 1795887610203,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "ownership": {
-        "default": 0,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "_id": "mrtuqo0EK3GR6Vnl",
-      "sort": 700000
+      "sort": 700000,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "mNTOgdyr8EPsjfa3",
@@ -577,18 +568,16 @@
         "exportSource": null,
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795887820657,
-        "modifiedTime": 1795888825526,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF"
-      },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
       },
       "_id": "7ZZ7Nc97dUCv7JSy",
-      "sort": 2500000
+      "sort": 2500000,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "mNTOgdyr8EPsjfa3",
@@ -624,18 +613,16 @@
         "exportSource": null,
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795887848563,
-        "modifiedTime": 1795888833692,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF"
-      },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
       },
       "_id": "wzSI7zpF8WCa3wLM",
-      "sort": 2600000
+      "sort": 2600000,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "mNTOgdyr8EPsjfa3",
@@ -666,11 +653,6 @@
       },
       "effects": [],
       "sort": 3900000,
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "flags": {},
       "_stats": {
         "compendiumSource": null,
@@ -678,10 +660,13 @@
         "exportSource": null,
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795887859248,
-        "modifiedTime": 1795888850650,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -721,21 +706,19 @@
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795887907000,
-        "modifiedTime": 1795888754189,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "_id": "TwU8wwS9QoUXJPFY",
-      "sort": 50000
+      "sort": 50000,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "gH7BTDe00mlTUORk",
@@ -771,21 +754,19 @@
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795888010561,
-        "modifiedTime": 1795970326893,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "_id": "jA1y91TUKhUAFics",
-      "sort": 900000
+      "sort": 900000,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "d6IiJmmpfjkyrBQl",
@@ -867,10 +848,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795888336284,
-            "modifiedTime": 1795888336284,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -923,10 +904,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795888347605,
-            "modifiedTime": 1795888347605,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -979,10 +960,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795888386762,
-            "modifiedTime": 1795888386762,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -1035,10 +1016,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795888395798,
-            "modifiedTime": 1795888395798,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -1091,10 +1072,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795888433906,
-            "modifiedTime": 1795888433906,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -1148,9 +1129,9 @@
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
             "systemVersion": "F.2.1.1.a",
-            "createdTime": 1796344824387,
-            "modifiedTime": 1796344824387,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -1204,9 +1185,9 @@
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
             "systemVersion": "F.2.1.1.a",
-            "createdTime": 1796344837219,
-            "modifiedTime": 1796344837219,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -1218,20 +1199,18 @@
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
         "systemVersion": "F.2.1.1.a",
-        "createdTime": 1795888100618,
-        "modifiedTime": 1796344764627,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "_id": "GF0i3TJa0XKQhi2K",
-      "sort": 1300000
+      "sort": 1300000,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "4IJpIRFN5w5W2YoV",
@@ -1239,7 +1218,7 @@
       "type": "power",
       "img": "modules/pandp-ue-compendia/img/svg/brain-stem.svg",
       "system": {
-        "description": "<p>Variant of @UUID[Actor.7LQVnZgKXC7A8K5M.Item.GF0i3TJa0XKQhi2K](@UUID[Compendium.pandp-ue-compendia.pandp-ue-powers.Item.0taF6YmHlaYepJA6])</p>",
+        "description": "<p>Variant of Destructo Cloud(@UUID[Compendium.pandp-ue-compendia.pandp-ue-powers.Item.0taF6YmHlaYepJA6])</p>",
         "rank": 11,
         "baseline_scaling_options": {
           "half_rank": false,
@@ -1313,10 +1292,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795889731761,
-            "modifiedTime": 1795889731761,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -1369,10 +1348,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795889844162,
-            "modifiedTime": 1795889844162,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -1428,10 +1407,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795889850429,
-            "modifiedTime": 1795971628223,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -1484,10 +1463,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795889975745,
-            "modifiedTime": 1795889975745,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -1540,125 +1519,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795890044161,
-            "modifiedTime": 1795890044161,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          }
-        },
-        {
-          "name": "Affect Inanimate x3 [SUPER, MAGIC, TECH]",
-          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> This Pro applies to Powers that affect only living beings. It means the Power can also affect one type of inanimate being; in other words, characters with the Inanimate Power from one Source x3 (SUPER, MAGIC, TECH). You can apply this Pro multiple times to affect different types of inanimate beings.</span></p>",
-          "transfer": false,
-          "system": {
-            "changes": [
-              {
-                "key": "cost_flat",
-                "type": "custom",
-                "value": 3,
-                "phase": "initial",
-                "priority": null
-              },
-              {
-                "key": "cost_per_rank",
-                "type": "custom",
-                "value": 0,
-                "phase": "initial",
-                "priority": null
-              },
-              {
-                "key": "kind",
-                "type": "custom",
-                "value": "pro",
-                "phase": "initial",
-                "priority": null
-              }
-            ]
-          },
-          "_id": "TBOmIqSLkeVDxZ4p",
-          "img": "icons/svg/aura.svg",
-          "type": "base",
-          "disabled": false,
-          "start": null,
-          "duration": {
-            "value": null,
-            "units": "seconds",
-            "expiry": null,
-            "expired": false
-          },
-          "origin": null,
-          "tint": "#ffffff",
-          "statuses": [],
-          "showIcon": 1,
-          "folder": null,
-          "sort": 0,
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.368",
-            "systemId": "prowlers-and-paragons",
             "systemVersion": "F.2.1.1.a",
-            "createdTime": 1795971405784,
-            "modifiedTime": 1796345069753,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          }
-        },
-        {
-          "name": "Ranged (from Touch/Zone)",
-          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power can affect targets at Distant Range. When this Pro is applied to a Zone Power, the Power's area of effect no longer needs to be centered on the character using it.</span></p>",
-          "transfer": false,
-          "system": {
-            "changes": [
-              {
-                "key": "cost_flat",
-                "value": 4,
-                "type": "custom",
-                "phase": "initial"
-              },
-              {
-                "key": "cost_per_rank",
-                "value": 0,
-                "type": "custom",
-                "phase": "initial"
-              },
-              {
-                "key": "kind",
-                "value": "pro",
-                "type": "custom",
-                "phase": "initial"
-              }
-            ]
-          },
-          "_id": "9P5ohKKo7fmS0S5n",
-          "img": "icons/svg/aura.svg",
-          "type": "base",
-          "disabled": false,
-          "start": null,
-          "duration": {
-            "value": null,
-            "units": "seconds",
-            "expiry": null,
-            "expired": false
-          },
-          "origin": null,
-          "tint": "#ffffff",
-          "statuses": [],
-          "showIcon": 1,
-          "folder": null,
-          "sort": 0,
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.368",
-            "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795971794294,
-            "modifiedTime": 1795971794294,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -1711,10 +1575,125 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795971821201,
-            "modifiedTime": 1795971821201,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Line of Sight (augmenting Touch/Zone)",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power can affect targets at Extreme Range. When this Pro is applied to a Zone Power, the Power's area of effect no longer needs to be centered on the character using it.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 6,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "K00WWFDQXbB1amFg",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": 1796357786199,
+            "modifiedTime": 1796357786199,
+            "lastModifiedBy": "vWiFuz298RWV2zll",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Affect Inanimate {TECH}",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> This Pro applies to Powers that affect only living beings. It means the Power can also affect one type of inanimate being; in other words, characters with the Inanimate Power from one Source (TECH, by being corrosive). You can apply this Pro multiple times to affect different types of inanimate beings.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "type": "custom",
+                "value": 1,
+                "phase": "initial",
+                "priority": null
+              },
+              {
+                "key": "cost_per_rank",
+                "type": "custom",
+                "value": 0,
+                "phase": "initial",
+                "priority": null
+              },
+              {
+                "key": "kind",
+                "type": "custom",
+                "value": "pro",
+                "phase": "initial",
+                "priority": null
+              }
+            ]
+          },
+          "_id": "YtlHYm5ffTuoYZqy",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": 1796358032972,
+            "modifiedTime": 1796358109316,
+            "lastModifiedBy": "vWiFuz298RWV2zll",
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -1726,20 +1705,18 @@
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
         "systemVersion": "F.2.1.1.a",
-        "createdTime": 1795888147490,
-        "modifiedTime": 1796344738615,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "createdTime": null,
+        "modifiedTime": 1796358066285,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "_id": "3gBGJrRMgtkVz9HI",
-      "sort": 0
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      }
     }
   ],
   "effects": [
@@ -1773,7 +1750,7 @@
             "key": "system.tokenprop.def_token",
             "type": "override",
             "value": {
-              "x": 1.5,
+              "x": 3,
               "y": 3
             },
             "phase": "initial",
@@ -1799,9 +1776,9 @@
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
         "systemVersion": "F.2.1.1.a",
-        "createdTime": 1796355195143,
-        "modifiedTime": 1796355275236,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "createdTime": null,
+        "modifiedTime": 1796357302933,
+        "lastModifiedBy": null,
         "compendiumSource": "Compendium.pandp-ue-compendia.ease-of-use-effects.ActiveEffect.Yww0a8cK4jsOnIKW",
         "duplicateSource": null,
         "exportSource": null
@@ -1809,6 +1786,7 @@
       "sort": 0
     }
   ],
+  "folder": null,
   "ownership": {
     "default": 0
   },
@@ -1817,14 +1795,14 @@
     "coreVersion": "14.368",
     "systemId": "prowlers-and-paragons",
     "systemVersion": "F.2.1.1.a",
-    "createdTime": 1795887444614,
-    "modifiedTime": 1796355290595,
-    "lastModifiedBy": "6gnxVKImhfQOVGtF",
+    "createdTime": 1796357204777,
+    "modifiedTime": 1796357204777,
+    "lastModifiedBy": "vWiFuz298RWV2zll",
     "compendiumSource": null,
     "duplicateSource": "Actor.ySRxTiuJDLBbSZhp",
     "exportSource": {
-      "worldId": "superhero-shenanigans",
-      "uuid": "Actor.7LQVnZgKXC7A8K5M",
+      "worldId": "test",
+      "uuid": "Actor.POBQre5mxbxeWUi0",
       "coreVersion": "14.368",
       "systemId": "prowlers-and-paragons",
       "systemVersion": "F.2.1.1.a"

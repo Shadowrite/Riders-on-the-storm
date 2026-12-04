@@ -1,5 +1,4 @@
 {
-  "folder": "m3spTiZDCatlbbar",
   "name": "subtermina",
   "type": "character",
   "img": "assets/Heroes/Art/anon/heroes/senKi/subtermina-Fullview.webp",
@@ -130,7 +129,7 @@
       "src": "assets/Heroes/Art/anon/heroes/senKi/subtermina-Fullview.webp",
       "anchorX": 0.5,
       "anchorY": 0.5,
-      "fit": "height",
+      "fit": "contain",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",
@@ -293,10 +292,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795889263762,
-            "modifiedTime": 1795889263762,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -307,21 +306,19 @@
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795889263762,
-        "modifiedTime": 1795889405489,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "_id": "tKjneZJvlrhfC94W",
-      "sort": 0
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "agHIudcFkLwSAOHc",
@@ -397,10 +394,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795889263762,
-            "modifiedTime": 1795889263762,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -411,21 +408,19 @@
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795889263762,
-        "modifiedTime": 1795890763441,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "_id": "ubXr5RXwb0Qsowi1",
-      "sort": 0
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "name": "Grandpas (Relationship)",
@@ -438,21 +433,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "flags": {},
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795889263762,
-        "modifiedTime": 1795889263762,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -466,21 +460,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "flags": {},
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795889263762,
-        "modifiedTime": 1795889263762,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -498,21 +491,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "flags": {},
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795889263762,
-        "modifiedTime": 1795889263762,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -526,21 +518,20 @@
       "effects": [],
       "folder": null,
       "sort": 0,
-      "ownership": {
-        "default": 0,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "flags": {},
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795890675204,
-        "modifiedTime": 1795890683649,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
+      },
+      "ownership": {
+        "default": 0
       }
     },
     {
@@ -623,10 +614,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795891388208,
-            "modifiedTime": 1795891388208,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -679,10 +670,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795891437343,
-            "modifiedTime": 1795891437343,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -735,10 +726,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795891494340,
-            "modifiedTime": 1795891494340,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -791,10 +782,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795891557666,
-            "modifiedTime": 1795891557666,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -847,10 +838,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795969559641,
-            "modifiedTime": 1795969559641,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -862,20 +853,18 @@
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
         "systemVersion": "F.2.1.1.a",
-        "createdTime": 1795891076389,
-        "modifiedTime": 1796344632718,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "_id": "lnCd8fdp3PtblWxC",
-      "sort": 4200000
+      "sort": 4200000,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "agHIudcFkLwSAOHc",
@@ -954,10 +943,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795891710694,
-            "modifiedTime": 1795891727231,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -971,18 +960,16 @@
         "exportSource": null,
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795891590098,
-        "modifiedTime": 1795891758675,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF"
-      },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
       },
       "_id": "QbWizLtVcBNV0Q3x",
-      "sort": 100000
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "mNTOgdyr8EPsjfa3",
@@ -1058,10 +1045,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795891879543,
-            "modifiedTime": 1795891879543,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -1114,10 +1101,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795891887633,
-            "modifiedTime": 1795891887633,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -1131,18 +1118,16 @@
         "exportSource": null,
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795891859185,
-        "modifiedTime": 1795892656266,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF"
-      },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
       },
       "_id": "0WLkrkTgZgcDFoQR",
-      "sort": 2300000
+      "sort": 2300000,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "gH7BTDe00mlTUORk",
@@ -1178,21 +1163,19 @@
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795891991057,
-        "modifiedTime": 1795892057584,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "_id": "1jF8qAdUrOIPCFpM",
-      "sort": 700000
+      "sort": 700000,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "gH7BTDe00mlTUORk",
@@ -1228,21 +1211,19 @@
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795892015393,
-        "modifiedTime": 1795892593353,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "_id": "RPwOx12MlJXF1asJ",
-      "sort": 600000
+      "sort": 600000,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "mNTOgdyr8EPsjfa3",
@@ -1274,21 +1255,19 @@
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795892092856,
-        "modifiedTime": 1795968995479,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "_id": "RIr68ymNXdJdO2gi",
-      "sort": 1100000
+      "sort": 1100000,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "d6IiJmmpfjkyrBQl",
@@ -1359,10 +1338,10 @@
           "_stats": {
             "coreVersion": "14.368",
             "systemId": "prowlers-and-paragons",
-            "systemVersion": "F.2.1.0.a",
-            "createdTime": 1795892773587,
-            "modifiedTime": 1795892917542,
-            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
             "compendiumSource": null,
             "duplicateSource": null,
             "exportSource": null
@@ -1373,21 +1352,19 @@
       "_stats": {
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795892173592,
-        "modifiedTime": 1795969235315,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
-      },
       "_id": "6zCQ3zxd9prFAlMH",
-      "sort": 3600000
+      "sort": 3600000,
+      "ownership": {
+        "default": 0
+      }
     },
     {
       "folder": "mNTOgdyr8EPsjfa3",
@@ -1422,18 +1399,16 @@
         "exportSource": null,
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
-        "systemVersion": "F.2.1.0.a",
-        "createdTime": 1795892616399,
-        "modifiedTime": 1795892641152,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF"
-      },
-      "ownership": {
-        "default": 0,
-        "khs7GSTZqyLWSgja": 3,
-        "6gnxVKImhfQOVGtF": 3
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
       },
       "_id": "oVZuPJsh1s42eVea",
-      "sort": 3100000
+      "sort": 3100000,
+      "ownership": {
+        "default": 0
+      }
     }
   ],
   "effects": [
@@ -1493,9 +1468,9 @@
         "coreVersion": "14.368",
         "systemId": "prowlers-and-paragons",
         "systemVersion": "F.2.1.1.a",
-        "createdTime": 1795889263762,
-        "modifiedTime": 1796355331670,
-        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
         "compendiumSource": "Compendium.world.tokenprop.ActiveEffect.qfkFVzDBOP9ZU96U",
         "duplicateSource": null,
         "exportSource": null
@@ -1503,6 +1478,7 @@
       "sort": 0
     }
   ],
+  "folder": null,
   "ownership": {
     "default": 0
   },
@@ -1516,14 +1492,14 @@
     "coreVersion": "14.368",
     "systemId": "prowlers-and-paragons",
     "systemVersion": "F.2.1.1.a",
-    "createdTime": 1795889263762,
-    "modifiedTime": 1796348894957,
-    "lastModifiedBy": "6gnxVKImhfQOVGtF",
+    "createdTime": 1796357123493,
+    "modifiedTime": 1796357242300,
+    "lastModifiedBy": "vWiFuz298RWV2zll",
     "compendiumSource": null,
     "duplicateSource": "Actor.7LQVnZgKXC7A8K5M",
     "exportSource": {
-      "worldId": "superhero-shenanigans",
-      "uuid": "Actor.PrsrSveVMysyTjd3",
+      "worldId": "test",
+      "uuid": "Actor.M1TsdPfEHZ2L8iLf",
       "coreVersion": "14.368",
       "systemId": "prowlers-and-paragons",
       "systemVersion": "F.2.1.1.a"
