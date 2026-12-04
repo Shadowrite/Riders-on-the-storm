@@ -1,0 +1,1860 @@
+{
+  "folder": "mZ5TTUAXCgTtzuhc",
+  "name": "Void Ranger",
+  "type": "character",
+  "img": "assets/Heroes/Art/vavilonica/heroes/Void%20Ranger/Void%20Ranger-fullview.webp",
+  "system": {
+    "health": {
+      "value": 2,
+      "max": 2
+    },
+    "edge": {
+      "value": 4
+    },
+    "biography": {
+      "misc": "",
+      "alias": "Clint Callaway",
+      "description": "",
+      "motivation": "Adventure!",
+      "quote": "\"This remind me of that time when...\"",
+      "connections": "",
+      "details": "",
+      "origin": "<p>20 years ago, on his daily commute to work, Clint fell into a wormhole, ending up in an alien dimension. Through a myriad of wacky adventures, he not only survived, but became known as the Void Ranger, the pilot of the Void Frame. An interdimensional hero, habitual adventurer, occasional criminal and a general nuisance.</p>"
+    },
+    "abilities": {
+      "agility": {
+        "value": 1,
+        "modifier": 0
+      },
+      "intellect": {
+        "value": 2,
+        "modifier": 0
+      },
+      "might": {
+        "value": 2,
+        "modifier": 0
+      },
+      "perception": {
+        "value": 2,
+        "modifier": 0
+      },
+      "toughness": {
+        "value": 2,
+        "modifier": 0
+      },
+      "willpower": {
+        "value": 2,
+        "modifier": 0
+      }
+    },
+    "talents": {
+      "academics": {
+        "value": 1,
+        "modifier": 0
+      },
+      "charm": {
+        "value": 3,
+        "modifier": 0
+      },
+      "command": {
+        "value": 3,
+        "modifier": 0
+      },
+      "covert": {
+        "value": 1,
+        "modifier": 0
+      },
+      "investigation": {
+        "value": 4,
+        "modifier": 0
+      },
+      "medicine": {
+        "value": 1,
+        "modifier": 0
+      },
+      "professional": {
+        "value": 1,
+        "modifier": 0
+      },
+      "science": {
+        "value": 6,
+        "modifier": 0
+      },
+      "streetwise": {
+        "value": 1,
+        "modifier": 0
+      },
+      "survival": {
+        "value": 3,
+        "modifier": 0
+      },
+      "technology": {
+        "value": 12,
+        "modifier": 0
+      },
+      "vehicles": {
+        "value": 5,
+        "modifier": 0
+      }
+    },
+    "package_applied": "",
+    "startingResolveOverride": false,
+    "resolve": {
+      "value": 25,
+      "starting": 0,
+      "derived": 25,
+      "max": 0
+    },
+    "resolveFromOtherSources": 3,
+    "gear": {
+      "misc": ""
+    },
+    "healthOverride": false,
+    "halveHealth": false,
+    "edgeOverride": false,
+    "earnedHeroPoints": 11,
+    "heroPointsOverride": false,
+    "baseHeroPoints": 125,
+    "traitCapOverride": false,
+    "traitCap": 12,
+    "hideActorDetails": "none"
+  },
+  "prototypeToken": {
+    "name": "Void Ranger",
+    "displayName": 30,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "assets/Heroes/Art/vavilonica/heroes/Void%20Ranger/*Void%20Ranger-fullview.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "height",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 233.9726266148964,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "color": "#000000",
+      "coloration": 1,
+      "dim": 1,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 2,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": "walk",
+    "flags": {
+      "about-face": {
+        "indicatorDisabled": false,
+        "flipOrRotate": "global",
+        "facingDirection": "global",
+        "rotationOffset": 0,
+        "direction": 323.9726266148964,
+        "prevPos": {
+          "x": 2567,
+          "y": 1574
+        }
+      }
+    },
+    "randomImg": true,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Universal Phone",
+      "type": "power",
+      "_id": "GIH51eOwDPXIkJ8d",
+      "img": "modules/pandp-ue-compendia/img/svg/radar-dish.svg",
+      "system": {
+        "description": "<p>You can detect, receive, store, and transmit communications and information across whatever networks exist in your game. Your range is worldwide or farther if it makes sense in the game world. Although you can interface with mundane communication systems, you don't require physical infrastructure like cell towers or communication satellites. This Power works automatically, but you may have to make Technology rolls to do things like tap into secure networks or channels.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 3,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Communications",
+        "rank_type": "default",
+        "range": "self",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Phone (Item)",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power comes from an item you carry or wear. Objects implanted into your body are not considered items for these purposes. When you apply this Con to a Power, you must decide whether the item is mundane or unbreakable. Mundane items can be damaged or destroyed, but they can also be repaired or replaced without too much trouble. Unbreakable items are almost impossible to damage or destroy, but they must be recovered if lost, stolen, or taken from you. You must also decide if others can use the item; there are advantages and disadvantages either way. When this Con is applied to an Ability or Talent, its rank drops to 2d if the item is taken away or stops working, but you are free to spend Hero Points to raise the Trait's default rank above this 2d baseline.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "type": "custom",
+                "value": -1,
+                "phase": "initial",
+                "priority": null
+              },
+              {
+                "key": "cost_per_rank",
+                "type": "custom",
+                "value": 0,
+                "phase": "initial",
+                "priority": null
+              },
+              {
+                "key": "kind",
+                "type": "custom",
+                "value": "con",
+                "phase": "initial",
+                "priority": null
+              }
+            ]
+          },
+          "_id": "Q488E7DE6DSU4cQK",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1796100787651,
+            "modifiedTime": 1796100806078,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "sort": 4200000,
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796100737664,
+        "modifiedTime": 1796100809378,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      }
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Auto Translator",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/graduate-cap.svg",
+      "system": {
+        "description": "<p>All characters can speak one or two languages, but you speak a number of extra languages equal to your Intellect. You can select these languages ahead of time or during play.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Languages",
+        "rank_type": "default",
+        "range": "self",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Hyper Translation (Languages)",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> </span><span style=\"color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You are instantly fluent in any language you encounter. You can't speak languages your vocal cords can't mimic, or understand ones your senses can't perceive</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "00v3GByxza0cyYDz",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1796100832648,
+            "modifiedTime": 1796100832648,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Item",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power comes from an item you carry or wear. Objects implanted into your body are not considered items for these purposes. When you apply this Con to a Power, you must decide whether the item is mundane or unbreakable. Mundane items can be damaged or destroyed, but they can also be repaired or replaced without too much trouble. Unbreakable items are almost impossible to damage or destroy, but they must be recovered if lost, stolen, or taken from you. You must also decide if others can use the item; there are advantages and disadvantages either way. When this Con is applied to an Ability or Talent, its rank drops to 2d if the item is taken away or stops working, but you are free to spend Hero Points to raise the Trait's default rank above this 2d baseline.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -1,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "7Z1li0jjCUNuCFMj",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1796100901061,
+            "modifiedTime": 1796100901061,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796100757134,
+        "modifiedTime": 1796100836398,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "yXBW9uDNg5o7YUCP",
+      "sort": 1900000
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Warp Pouch",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/backpack.svg",
+      "system": {
+        "description": "<p>You can access a storehouse of mundane weapons, armor, gear, and even vehicles from wherever you are. This might involve teleporting these things to and from a secret warehouse, pulling them out of a magic bag or hat, carrying them around in shrunken form, creating them out of thin air, or something else entirely. These items only last until the end of the scene, unless you have Resources or Wealth, in which case you may very well be using this Power to grab your own items out of storage.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 6,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Portable Storehouse",
+        "rank_type": "default",
+        "source": "super",
+        "range": "self",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Item",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power comes from an item you carry or wear. Objects implanted into your body are not considered items for these purposes. When you apply this Con to a Power, you must decide whether the item is mundane or unbreakable. Mundane items can be damaged or destroyed, but they can also be repaired or replaced without too much trouble. Unbreakable items are almost impossible to damage or destroy, but they must be recovered if lost, stolen, or taken from you. You must also decide if others can use the item; there are advantages and disadvantages either way. When this Con is applied to an Ability or Talent, its rank drops to 2d if the item is taken away or stops working, but you are free to spend Hero Points to raise the Trait's default rank above this 2d baseline.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -1,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "E6BpFsizIEKPNsCV",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1796100926725,
+            "modifiedTime": 1796100926725,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796100880893,
+        "modifiedTime": 1796100911148,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "V3ZPKpmPSjNvQepN",
+      "sort": 0
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Quantum Analyzers",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/gps.svg",
+      "system": {
+        "description": "<p>You can tag objects you touch with a tracer. Once tagged, you can follow objects anywhere in the world for the rest of the story. You might need to make an Intellect roll if the object moves to a location that somehow blocks this Power, but otherwise this is automatic. A person who suspects they've been tagged can search for your tracer, but finding it requires a Daunting (3) Perception roll.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 3,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Tracer",
+        "rank_type": "default",
+        "range": "self",
+        "connected_ability": "perception",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Item",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power comes from an item you carry or wear. Objects implanted into your body are not considered items for these purposes. When you apply this Con to a Power, you must decide whether the item is mundane or unbreakable. Mundane items can be damaged or destroyed, but they can also be repaired or replaced without too much trouble. Unbreakable items are almost impossible to damage or destroy, but they must be recovered if lost, stolen, or taken from you. You must also decide if others can use the item; there are advantages and disadvantages either way. When this Con is applied to an Ability or Talent, its rank drops to 2d if the item is taken away or stops working, but you are free to spend Hero Points to raise the Trait's default rank above this 2d baseline.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -1,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "pcMZV1IWysKfQhYn",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1796100980970,
+            "modifiedTime": 1796100980970,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Tracker (Tracer)",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> If you have an object that recently belonged to a subject or you visit a location the subject visited within the last day or so, you can track them as if they'd been tagged.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 3,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "v10R7sp600sHnOWi",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1796101006516,
+            "modifiedTime": 1796101006516,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796100946866,
+        "modifiedTime": 1796101009060,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "Xzsyx5Qt8nfjRMNn",
+      "sort": 400000
+    },
+    {
+      "name": "Suit's Life Support",
+      "type": "power",
+      "_id": "C8QG2xunNI7XGRYH",
+      "img": "modules/pandp-ue-compendia/img/svg/strong.svg",
+      "system": {
+        "description": "<p>Your body instantly adapts to your surroundings, letting you breathe, move around, sense things, and survive in alien or hostile environments. For example, you might grow gills, fins, and a membrane over your eyes while underwater, plus you'd become immune to undersea pressure and temperature.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 12,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "shortDescription": "Adaptation",
+        "rank_type": "default",
+        "range": "self",
+        "connected_ability": "willpower",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Item",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power comes from an item you carry or wear. Objects implanted into your body are not considered items for these purposes. When you apply this Con to a Power, you must decide whether the item is mundane or unbreakable. Mundane items can be damaged or destroyed, but they can also be repaired or replaced without too much trouble. Unbreakable items are almost impossible to damage or destroy, but they must be recovered if lost, stolen, or taken from you. You must also decide if others can use the item; there are advantages and disadvantages either way. When this Con is applied to an Ability or Talent, its rank drops to 2d if the item is taken away or stops working, but you are free to spend Hero Points to raise the Trait's default rank above this 2d baseline.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -1,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "w4xUsOHwguO822ti",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1796101063639,
+            "modifiedTime": 1796101063639,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": "mNTOgdyr8EPsjfa3",
+      "sort": 4400000,
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796101024996,
+        "modifiedTime": 1796101073446,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      }
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Experienced at Failing",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/rally-the-troops.svg",
+      "system": {
+        "description": "<p>You lead your team in battle. As long as you can see and communicate with them, you can spend a free action to let each of your allies reroll one challenge roll per combat scene.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 6,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Leadership",
+        "rank_type": "default",
+        "source": "super",
+        "range": "self",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796101083469,
+        "modifiedTime": 1796101096350,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "HkrQwMu8bFvx43ES",
+      "sort": 2100000
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Likes Animals",
+      "type": "power",
+      "_id": "nIqTitPy69XxG03i",
+      "img": "modules/pandp-ue-compendia/img/svg/paw-heart.svg",
+      "system": {
+        "description": "<p>You share an empathic understanding with animals. Animals are unlikely to attack you without good reason, such as if they're injured or protecting their young, and even then, you may be able to dissuade them (especially if you have snacks because, well, because snacks).</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Animal Empathy",
+        "rank_type": "default",
+        "source": "super",
+        "range": "self",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "sort": 3300000,
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796101113857,
+        "modifiedTime": 1796101125417,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      }
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "\"Inspirational\" Stories",
+      "type": "power",
+      "_id": "FhVD6Oti2tMauUSr",
+      "img": "modules/pandp-ue-compendia/img/svg/strong.svg",
+      "system": {
+        "description": "<p>You can spend 1 point of Resolve to bolster yourself and all allies within range, granting you all a +1d bonus on all challenge rolls for the rest of the scene. Your allies must remain within the Power's area of effect to get this bonus. You must use an action to activate this Power, but once you do, you can sustain it as a free action. This Power always expires at the end of a scene, if not sooner. Buff can't be stacked, not even if multiple characters have it from different Sources.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 12,
+        "toggleable": true,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Buff",
+        "rank_type": "default",
+        "range": "zone",
+        "connected_ability": "willpower",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "sort": 4000000,
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796101143768,
+        "modifiedTime": 1796101161771,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      }
+    },
+    {
+      "folder": "4IJpIRFN5w5W2YoV",
+      "name": "Refuses to Give Up",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/star-medal.svg",
+      "system": {
+        "description": "<p>Your determination is legendary, even for a Hero. You begin every issue with 1 extra point of Resolve for every 5 Hero Points you put into Determination. This Power has no rank and can't be absorbed, drained, mimicked, or affected by other abilities. Only Heroes can make use of this power.</p>",
+        "rank": 2,
+        "baseline_scaling_options": {},
+        "cost": 5,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "rank_type": "special",
+        "source": "innate",
+        "range": "self",
+        "shortDescription": "Determination",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": true,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796101169219,
+        "modifiedTime": 1796208686649,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "OYsREnPRucPC5ffK",
+      "sort": 100000
+    },
+    {
+      "name": "Advanced Heavy Armor",
+      "type": "armor",
+      "system": {
+        "description": "<p>Void Ranger's Trusty Armor</p><p><strong>RIGID</strong></p>",
+        "armor_bonus": 8,
+        "override_cost": false,
+        "final_cost": 0
+      },
+      "_id": "ahQ7oxSpZFADwOGX",
+      "img": "icons/equipment/chest/riot-blue.webp",
+      "effects": [
+        {
+          "name": "Fitted",
+          "description": "<p><span style=\"background-color:#000;color:rgb(255, 255, 255)\"><strong>GEAR</strong>:</span><span style=\"text-decoration:underline\"><span style=\"text-decoration:underline\"> This feature is added to Bulky or Rigid armor to eliminate the penalty to challenge rolls involving acrobatics, stealth, and speed. The penalty still applies when swimming in the armor.</span></span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "1WinMlab0xf8Qw4V",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1",
+            "createdTime": 1796246974580,
+            "modifiedTime": 1796246974580,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Masterpiece",
+          "description": "<p><span style=\"background-color:#000;color:rgb(255, 255, 255)\"><strong>GEAR</strong>:</span><span style=\"text-decoration:underline\"><span style=\"text-decoration:underline\"> An item with this feature is exceptionally well-crafted and constructed of high quality or materials or parts. This lets you reroll one challenge roll per scene when using the item</span></span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "ICa57VFiT3fxm7Xe",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1",
+            "createdTime": 1796246978227,
+            "modifiedTime": 1796246978227,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Reinforced",
+          "description": "<p><span style=\"background-color:#000;color:rgb(255, 255, 255)\"><strong>GEAR</strong>:</span><span style=\"text-decoration:underline\"><span style=\"text-decoration:underline\"> This feature usually indicates that the armor is constructed of especially damage-resistant materials. It increases the Armor Bonus provided by the item by 1d.</span></span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "twPtCw4GxhQWWJXu",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1",
+            "createdTime": 1796246980179,
+            "modifiedTime": 1796246980179,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Upgraded",
+          "description": "<p><span style=\"background-color:#000;color:rgb(255, 255, 255)\"><strong>GEAR</strong>:</span><span style=\"text-decoration:underline\"><span style=\"text-decoration:underline\"> This feature increases the Armor Bonus provided by armor, the Shield Bonus provided by a shield, the Weapon Bonus provided by a weapon, or the core bonus provided by any other item by 1d. This bonus stacks with that provided by other features.</span></span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "C2OaFU0fij0zGhoW",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1",
+            "createdTime": 1796246982769,
+            "modifiedTime": 1796246982769,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1",
+        "createdTime": 1796101245947,
+        "modifiedTime": 1796247290539,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Blast Pistol (12)",
+      "type": "weapon",
+      "system": {
+        "description": "<p>Shooty Shooty Pew Pew</p>",
+        "weapon_bonus": 8,
+        "ranged": true,
+        "override_cost": false,
+        "final_cost": 0
+      },
+      "_id": "Op5cVuhGaLFeb7mU",
+      "img": "icons/weapons/guns/gun-barrel.webp",
+      "effects": [
+        {
+          "name": "Very Accurate",
+          "description": "<p><span style=\"background-color:#000;color:rgb(255, 255, 255)\"><strong>GEAR</strong>:</span><span style=\"text-decoration:underline\"><span style=\"text-decoration:underline\"> A personal weapon with this feature is much more accurate than usual. This grants you a +2d bonus on your attack rolls when targeting an enemy using an active defense against your attack.</span></span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "1Jo214xFOPlA2KUP",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1",
+            "createdTime": 1796247070933,
+            "modifiedTime": 1796247070933,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Masterpiece",
+          "description": "<p><span style=\"background-color:#000;color:rgb(255, 255, 255)\"><strong>GEAR</strong>:</span><span style=\"text-decoration:underline\"><span style=\"text-decoration:underline\"> An item with this feature is exceptionally well-crafted and constructed of high quality or materials or parts. This lets you reroll one challenge roll per scene when using the item</span></span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "yYg0tw5DmnZREcs8",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1",
+            "createdTime": 1796247073433,
+            "modifiedTime": 1796247073433,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Very Powerful",
+          "description": "<p><span style=\"background-color:#000;color:rgb(255, 255, 255)\"><strong>GEAR</strong>:</span><span style=\"text-decoration:underline\"><span style=\"text-decoration:underline\"> A personal weapon with this feature is more powerful than usual. This grants you a +2d bonus on your attack rolls when targeting an enemy using a passive defense against your attack.</span></span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "lEeDvJqtdbtAISJ7",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1",
+            "createdTime": 1796247076030,
+            "modifiedTime": 1796247076030,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Upgraded",
+          "description": "<p><span style=\"background-color:#000;color:rgb(255, 255, 255)\"><strong>GEAR</strong>:</span><span style=\"text-decoration:underline\"><span style=\"text-decoration:underline\"> This feature increases the Armor Bonus provided by armor, the Shield Bonus provided by a shield, the Weapon Bonus provided by a weapon, or the core bonus provided by any other item by 1d. This bonus stacks with that provided by other features.</span></span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "oFPM39kjQclLCteh",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1",
+            "createdTime": 1796247079081,
+            "modifiedTime": 1796247079081,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Penetrating",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> This Pro applies to Powers that inflict physical or energy damage, and means they cut through physical objects like a hot knife through butter. Passive defenses are halved against the Power. Force fields are the exception; a target protected by the Force Field Power is immune to this effect. Active defenses are unaffected by this Pro. No Power can have this Pro and the @UUID[Compendium.pandp-ue-compendia.pandp-ue-cons.Item.h5zkaeDv74hihZ6m] Con.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 4,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "QUVyAXJP4sf8492z",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1",
+            "createdTime": 1796247096990,
+            "modifiedTime": 1796247096990,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1",
+        "createdTime": 1796101382080,
+        "modifiedTime": 1796247199828,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Unique Vehicle",
+      "type": "perk",
+      "_id": "l2m86HIqOCroiSF0",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "",
+        "cost": 5
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1",
+        "createdTime": 1796101669371,
+        "modifiedTime": 1796247335945,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Resources",
+      "type": "perk",
+      "_id": "vHuVzfaIJbRLcyVK",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "",
+        "cost": 1
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796101691330,
+        "modifiedTime": 1796101700140,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Reputation",
+      "type": "perk",
+      "_id": "bd26sDKXVfWLXDWT",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "",
+        "cost": 3
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796101739498,
+        "modifiedTime": 1796101739498,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Bad Guys (Enemy)",
+      "type": "flaw",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>Half the bad guys in the multiverse</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796101769154,
+        "modifiedTime": 1796101827656,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "SrJ9mr8xs5Xldhva",
+      "sort": 600000
+    },
+    {
+      "name": "Wanted by the Space Corps (Wanted)",
+      "type": "flaw",
+      "_id": "DgTlagAFxtdDkLaR",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796101800611,
+        "modifiedTime": 1796101816386,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Unlucky/Jinx",
+      "type": "flaw",
+      "_id": "gAIYFY8bvInSbph9",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796101856701,
+        "modifiedTime": 1796101856701,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Suit's Automatic Life Sustain",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/night-sleep.svg",
+      "system": {
+        "description": "<p>You can enter a state of suspended animation and remain that way as long as you wish. You barely age and don't need to breathe, eat, or drink anything while hibernating. You remain fully aware of your surroundings in this state and can revive yourself anytime you wish.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Hibernation",
+        "rank_type": "default",
+        "range": "self",
+        "connected_ability": "perception",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1",
+        "createdTime": 1796247541103,
+        "modifiedTime": 1796247558565,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "9B1suXJvStlQsfpU",
+      "sort": 2500000
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "prowlers-and-paragons",
+    "systemVersion": "F.2.1.1",
+    "createdTime": 1796100523660,
+    "modifiedTime": 1796341100125,
+    "lastModifiedBy": "6gnxVKImhfQOVGtF",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "superhero-shenanigans",
+      "uuid": "Actor.eGwvBMQQzAhwsfwI",
+      "coreVersion": "14.368",
+      "systemId": "prowlers-and-paragons",
+      "systemVersion": "F.2.1.1.a"
+    }
+  }
+}

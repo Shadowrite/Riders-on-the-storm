@@ -1,0 +1,1593 @@
+{
+  "name": "Psyche the Cat",
+  "type": "character",
+  "img": "icons/creatures/mammals/cat-hunched-glowing-red.webp",
+  "system": {
+    "health": {
+      "value": 5,
+      "max": 5
+    },
+    "edge": {
+      "value": 9
+    },
+    "biography": {
+      "misc": "",
+      "alias": "Snuggles",
+      "description": "",
+      "motivation": "Idealism",
+      "quote": "Meow",
+      "connections": "",
+      "details": "",
+      "origin": ""
+    },
+    "abilities": {
+      "agility": {
+        "value": 4,
+        "modifier": 0
+      },
+      "intellect": {
+        "value": 5,
+        "modifier": 0
+      },
+      "might": {
+        "value": 1,
+        "modifier": 0
+      },
+      "perception": {
+        "value": 4,
+        "modifier": 0
+      },
+      "toughness": {
+        "value": 4,
+        "modifier": 0
+      },
+      "willpower": {
+        "value": 5,
+        "modifier": 0
+      }
+    },
+    "talents": {
+      "academics": {
+        "value": 2,
+        "modifier": 0
+      },
+      "charm": {
+        "value": 2,
+        "modifier": 0
+      },
+      "command": {
+        "value": 2,
+        "modifier": 0
+      },
+      "covert": {
+        "value": 5,
+        "modifier": 0
+      },
+      "investigation": {
+        "value": 3,
+        "modifier": 0
+      },
+      "medicine": {
+        "value": 1,
+        "modifier": 0
+      },
+      "professional": {
+        "value": 1,
+        "modifier": 0
+      },
+      "science": {
+        "value": 3,
+        "modifier": 0
+      },
+      "streetwise": {
+        "value": 3,
+        "modifier": 0
+      },
+      "survival": {
+        "value": 3,
+        "modifier": 0
+      },
+      "technology": {
+        "value": 3,
+        "modifier": 0
+      },
+      "vehicles": {
+        "value": 1,
+        "modifier": 0
+      }
+    },
+    "package_applied": "superhero",
+    "resolve": {
+      "value": 5,
+      "starting": 5,
+      "max": 0,
+      "derived": 4
+    },
+    "gear": {
+      "misc": ""
+    },
+    "healthOverride": false,
+    "halveHealth": false,
+    "edgeOverride": false,
+    "earnedHeroPoints": 0,
+    "hideActorDetails": "none",
+    "startingResolveOverride": false,
+    "resolveFromOtherSources": 0,
+    "heroPointsOverride": false,
+    "baseHeroPoints": 125,
+    "traitCapOverride": false,
+    "traitCap": 12
+  },
+  "prototypeToken": {
+    "name": "Psyche",
+    "displayName": 30,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "icons/creatures/mammals/cat-hunched-glowing-red.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "height",
+      "scaleX": -0.8,
+      "scaleY": 0.8,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 258.69006752597977,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 1,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": "walk",
+    "flags": {
+      "about-face": {
+        "indicatorDisabled": false,
+        "flipOrRotate": "global",
+        "facingDirection": "global",
+        "rotationOffset": 0,
+        "direction": 348.69006752597977,
+        "prevPos": {
+          "x": 253,
+          "y": 424
+        }
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Animal Empathy",
+      "type": "power",
+      "_id": "LgjI9O1qhUODJvGG",
+      "img": "modules/pandp-ue-compendia/img/svg/paw-heart.svg",
+      "system": {
+        "description": "<p>You share an empathic understanding with animals. Animals are unlikely to attack you without good reason, such as if they're injured or protecting their young, and even then, you may be able to dissuade them (especially if you have snacks because, well, because snacks).</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Animal Empathy",
+        "rank_type": "default",
+        "source": "super",
+        "range": "self",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Speech (Animal Empathy)",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> You can communicate with animals. GMs determine how intelligent mundane animals are in their games and how they react to this. One could reasonably assume that domesticated animals and those comfortable with humans are usually friendly unless trained to be otherwise, but wild animals are likely much more cautious</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 3,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "DBR5H0BrmYz14CGu",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.0.2.a",
+            "createdTime": 1793555104027,
+            "modifiedTime": 1793555104027,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "sort": 3300000,
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.pcIaUPt6FzTzkWCz",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793555104027,
+        "modifiedTime": 1793555662126,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      }
+    },
+    {
+      "name": "Enhanced Hearing (Super Senses)",
+      "type": "procon",
+      "img": "modules/pandp-ue-compendia/img/svg/third-eye.svg",
+      "system": {
+        "description": "<p>You can detect extremely faint, distant, or muffled sounds impossible for ordinary humans to hear by making a Perception roll at a threshold of 4 or higher, as determined by the GM depending on the circumstances. Additionally, you can hear infrasound and ultrasound.</p>",
+        "cost_per_rank": 0,
+        "cost_flat": 1,
+        "kind": "pro"
+      },
+      "effects": [],
+      "folder": "SFNO1gNXLov8cmOU",
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793555104027,
+        "modifiedTime": 1793555104027,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-pros.Item.6J1Z1btpuENZa9wS",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "02nwHuuFzxRgxCxB",
+      "sort": 0
+    },
+    {
+      "name": "Wanted",
+      "type": "flaw",
+      "system": {
+        "description": ""
+      },
+      "_id": "wBriZnRfWQQT5JGU",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793555521780,
+        "modifiedTime": 1793555526940,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Pet/Sidekick",
+      "type": "perk",
+      "system": {
+        "description": "<p>Velvet Claw</p>",
+        "cost": 7
+      },
+      "_id": "MOd22yARj3ureZUs",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793555547342,
+        "modifiedTime": 1793555567512,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "folder": "gH7BTDe00mlTUORk",
+      "name": "Evasion",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/dodging.svg",
+      "system": {
+        "description": "<p>You are a nimble combatant who's always in motion. You can use Evasion instead of Agility when making active defense rolls and movement rolls (although this isn't a Travel Power and doesn't actually let you move any faster than normal). You can also use Evasion in place of Agility when performing or resisting combat stunts.</p>",
+        "rank": 4,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 0.5,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "rank_type": "baseline",
+        "source": "magic",
+        "range": "self",
+        "shortDescription": "Evasion",
+        "free": false,
+        "connected_ability": "agility",
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793555719214,
+        "modifiedTime": 1793555764536,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.n4hkPjgTc1gwvc3A",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "Q31jAtCqTSVz4NrR",
+      "sort": 600000
+    },
+    {
+      "folder": "gH7BTDe00mlTUORk",
+      "name": "Leaping",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/jump-across.svg",
+      "system": {
+        "description": "<p>This Travel Power lets you jump incredible distances, as shown on the Leaping table. Subtract 1d from your Power rank to determine how high you can jump straight up. Leaping can be used to travel long distances like any other Travel Power. This Power works best outdoors because it requires overhead clearance. As a result, your Leaping rank is capped at your Agility when making movement rolls indoors. Last, you can also use Leaping as an active defense against falling damage.</p><table><tbody><tr><td><p><span style=\"font-size: large\"><strong>Rank</strong></span></p></td><td data-colwidth=\"86\"><p><span style=\"font-size: large\"><strong>Jump</strong></span></p></td><td data-colwidth=\"407\"><p><span style=\"font-size: large\"><strong>Rank</strong></span></p></td><td data-colwidth=\"76\"><p><span style=\"font-size: large\"><strong>Jump</strong></span></p></td></tr><tr><td><p><strong>1d</strong></p></td><td data-colwidth=\"86\"><p>5 ft</p></td><td data-colwidth=\"407\"><p><strong>13d</strong></p></td><td data-colwidth=\"76\"><p>10 miles</p></td></tr><tr><td><p><strong>2d</strong></p></td><td data-colwidth=\"86\"><p>10 ft</p></td><td data-colwidth=\"407\"><p><strong>14d</strong></p></td><td data-colwidth=\"76\"><p>25 miles</p></td></tr><tr><td><p><strong>3d</strong></p></td><td data-colwidth=\"86\"><p>25 ft</p></td><td data-colwidth=\"407\"><p><strong>15d</strong></p></td><td data-colwidth=\"76\"><p>50 miles</p></td></tr><tr><td><p><strong>4d</strong></p></td><td data-colwidth=\"86\"><p>50 ft</p></td><td data-colwidth=\"407\"><p><strong>16d</strong></p></td><td data-colwidth=\"76\"><p>100 miles</p></td></tr><tr><td><p><strong>5d</strong></p></td><td data-colwidth=\"86\"><p>100 ft</p></td><td data-colwidth=\"407\"><p><strong>17d</strong></p></td><td data-colwidth=\"76\"><p>250 miles</p></td></tr><tr><td><p><strong>6d</strong></p></td><td data-colwidth=\"86\"><p>250 ft</p></td><td data-colwidth=\"407\"><p><strong>18d</strong></p></td><td data-colwidth=\"76\"><p>500 miles</p></td></tr><tr><td><p><strong>7d</strong></p></td><td data-colwidth=\"86\"><p>500 ft</p></td><td data-colwidth=\"407\"><p><strong>19d</strong></p></td><td data-colwidth=\"76\"><p>1,000 miles</p></td></tr><tr><td><p><strong>8d</strong></p></td><td data-colwidth=\"86\"><p>1,000 ft</p></td><td data-colwidth=\"407\"><p><strong>20d</strong></p></td><td data-colwidth=\"76\"><p>2,500 miles</p></td></tr><tr><td><p><strong>9d</strong></p></td><td data-colwidth=\"86\"><p>2,500 ft</p></td><td data-colwidth=\"407\"><p><strong>21d</strong></p></td><td data-colwidth=\"76\"><p>5,000 miles</p></td></tr><tr><td><p><strong>10d</strong></p></td><td data-colwidth=\"86\"><p>1 mile</p></td><td data-colwidth=\"407\"><p><strong>22d</strong></p></td><td data-colwidth=\"76\"><p>Planetary</p></td></tr><tr><td><p><strong>11d</strong></p></td><td data-colwidth=\"86\"><p>2 miles</p></td><td data-colwidth=\"407\"><p><strong>23d</strong></p></td><td data-colwidth=\"76\"><p>Orbital</p></td></tr><tr><td><p><strong>12d</strong></p></td><td data-colwidth=\"86\"><p>5 miles</p></td><td data-colwidth=\"407\"><p><strong>24d</strong></p></td><td data-colwidth=\"76\"><p>Lunar</p></td></tr></tbody></table>",
+        "rank": 1,
+        "baseline_scaling_options": {
+          "half_rank": true,
+          "special": false
+        },
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "baseline",
+        "shortDescription": "Leaping",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "might",
+        "source": "magic",
+        "range": "self",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793555804506,
+        "modifiedTime": 1793555836744,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.h9QmidsXfj95HhrX",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "UkKMFIVepJpCY7bi",
+      "sort": 300000
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Quick Change",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/clothes.svg",
+      "system": {
+        "description": "<p>You can change your attire and/or grooming (hairstyle, makeup, etc.) in an instant. Describe how this works. Using this Power takes an action.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 3,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Quick Change",
+        "rank_type": "default",
+        "connected_ability": "agility",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "range": "self",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "3 Charges per Scene",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power can only be used 3 times per scene. Powers with sustained effects like Invisibility or Phasing expend 1 use per page.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "88IcE1WMQ272wOKV",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.0.2.a",
+            "createdTime": 1793555900129,
+            "modifiedTime": 1793555900129,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793555867450,
+        "modifiedTime": 1793555903517,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.NCyavefAm45iWKTF",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "OVo3zreDcckD02Vo",
+      "sort": 1400000
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Weakness Detection",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/third-eye.svg",
+      "system": {
+        "description": "<p>You can find the weak points of any person or object you observe in person. If you spend 1 Resolve, your physical and energy attacks effectively gain the Penetrating Pro against that person or object for the rest of the scene. Additionally, this Power can also provide you with narrative information about the structural integrity, flaws, and stress points of any object you study (this doesn't cost Resolve).</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 3,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": true,
+        "charges": {
+          "value": 6,
+          "max": 6
+        },
+        "temporary": false,
+        "shortDescription": "Weakness Detection",
+        "rank_type": "default",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "range": "self",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "6 Charges per Scene",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power can only be used 6 times per scene. Powers with sustained effects like Invisibility or Phasing expend 1 use per page.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -1,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "UaOmeZBFnTsPFoAD",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.0.2.a",
+            "createdTime": 1793555969665,
+            "modifiedTime": 1793555969665,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793555911509,
+        "modifiedTime": 1793555981813,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.y5TUVJtJ3On163dZ",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "bxI8qt5P8se0gkdm",
+      "sort": 200000
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Omni Power",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/all-for-one.svg",
+      "system": {
+        "description": "<p>You possess a versatile ability that lets you mimic other Powers at this Power's rank. You can mimic any number of Powers per page, and you can switch between them in an instant, but each use of this Power after the first on the same page lowers your effective Omni-Power rank by 1d for the rest of that page. For these purposes, a \"use\" is any action, movement, or challenge roll involving this Power.</p><p>This reduction /svcerns how often you use this Power in one page; it has nothing to do with how many actions you perform. Accordingly, if you use this Power to perform 2 or more attacks on the same page, you also suffer the usual multiple action penalty on your attack rolls (see Chapter 4).</p><p>Powers with a default rank can only be mimicked if your current Omni-Power rank equals or exceeds their cost in Hero Points. For example, you need at least 3d Omni-Power to mimic Light because that Power costs 3 Hero Points. Omni-Power cannot be used to mimic Alternate Form, Determination, Inanimate, Life Drain, Luck, Nullify, Power Absorption, Power Mimicry, Preparation, Slay, or Time Stop.</p><p>You can apply Pros to the Powers you mimic by spending 1 Resolve per Pro, or 2 Resolve for Pros that cost at least 4 Hero Points. If you spend Hero Points to apply a Pro to this Power overall, you can apply it to any Power you mimic without spending Resolve. Cons can only be applied to this Power overall and affect all Powers you mimic. For example, if you apply the Signature Con to this Power, every Power you mimic will have the Signature Con.</p><p>There are two types of Omni-Powers: narrow and broad. Narrow Omni-Powers can imitate a limited set of abilities, and cost 3 Hero Points per rank. Broad Omni-Powers can imitate a wide array of abilities, and cost 5 Hero Points per rank. You must describe what your Omni-Power does when you select it by choosing whether or not to apply @UUID[Compendium.pandp-ue-compendia.pandp-ue-cons.Item.amlAOTiYNhXK26T9] so that both you and your GM understand what it can and can't do. This is especially important for broad Omni-Powers, which often do many things but should never let you do everything. GMs are free to limit or prohibit this Power.</p>",
+        "rank": 4,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 5,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "power",
+        "source": "super",
+        "range": "special",
+        "shortDescription": "Omni Power",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "agility",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Concentration",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power requires your complete attention. Once you use the Power, you can't perform other actions, move, or defend yourself until your next turn to act. If the Power's effects last or can be maintained for more than one page, you must keep concentrating or the Power will instantly expire.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -4,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "LxsXVeTfuMcvtm8N",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.0.2.a",
+            "createdTime": 1793556142006,
+            "modifiedTime": 1793556142006,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Recharge",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power must recharge between uses. It can only be used once every 3 pages. In other words, once you use the Power, you can't use it again for the next 2 pages.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -4,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "IZWxcdO0FpgRwUiR",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.0.2.a",
+            "createdTime": 1793556151634,
+            "modifiedTime": 1793556151634,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Signature",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power leaves a residue, energy signature, or something else that can be detected by anyone who knows what to look for and traced back to you. Describe the specifics when you apply this Con.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -1,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "BrwHfyiI6fEbNTPA",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.0.2.a",
+            "createdTime": 1793556155917,
+            "modifiedTime": 1793556155917,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Mostly Works (Conditional)",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power only works under certain conditions, and those are frequent enough to come by.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -1,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "dirM5ghyKFJMZ5MR",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.0.2.a",
+            "createdTime": 1793556162570,
+            "modifiedTime": 1793556162570,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793556069188,
+        "modifiedTime": 1793556176295,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.erHJGA5kBcyrfqYo",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "1VcbtGZz4VDs6cRn",
+      "sort": 500000
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Feline Mind Blast",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/telepathy.svg",
+      "system": {
+        "description": "<p>You can fire a mental attack that targets the mind or spirit, inflicting psychic damage on living beings by making a Mind Blast roll against your target's Willpower. This Power has no effect on inanimate objects and in fact goes right through them unless they have a psychic presence.</p>",
+        "rank": 5,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "power",
+        "range": "ranged",
+        "shortDescription": "Mind Blast",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "mgility",
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793556192940,
+        "modifiedTime": 1793556215254,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.HAa2jnTooz8QDTmq",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "vwCjxiwHKXeTrtYC",
+      "sort": 2700000
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Blink",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/invisible.svg",
+      "system": {
+        "description": "<p>You use your Powers to blink in and out of reality during combat. This can mean any number of things: phasing in and out of the physical world, rapidly changing your size and/or shape, sliding through dimensional portals, teleporting around opponents, or anything else you can imagine. Use Blink instead of Might when making close combat attack rolls and instead of Agility when making active defense rolls and movement rolls (although this isn't a Travel Power and doesn't actually let you move any faster than normal). If you have these Traits or other applicable Powers (such as Evasion, Martial Arts, or Strike) at an equal or greater rank, use their ranks + 1d instead.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": true,
+          "special_value": 8
+        },
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "rank_type": "baseline",
+        "range": "self",
+        "shortDescription": "Blink",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "connected_ability": "agility",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793556275984,
+        "modifiedTime": 1793556592581,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.dhOe6uqNI4UA3VM5",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "C1dhCJ1YHpHpCrHi",
+      "sort": 4800000
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Dimensional Travel",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/portal.svg",
+      "system": {
+        "description": "<p>You can travel to other dimensions. Although it involves travel, you must spend an action to use this Power. The first time you travel to an unfamiliar dimension, you arrive at a random location determined by the GM. After that, you return to where you were when you left, or you can spend 1 Resolve to arrive at another familiar location of your choosing. You can use this Power a number of times per issue equal to your Willpower without paying anything. Each use after that costs 1 Resolve.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 6,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Dimensional Travel",
+        "rank_type": "default",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "range": "self",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.NbfrqCQQZMngkEGd",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793556357816,
+        "modifiedTime": 1793556382812,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "fB0JKokAFnwsP7es",
+      "sort": 3400000
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Teleportation",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/teleport.svg",
+      "system": {
+        "description": "<p>You can instantly travel as far as shown on the Teleportation table. You can teleport through solid objects, but not through force fields. You have no trouble reaching places you can see or locations whose layout you know well. If you try teleporting to an unfamiliar place, roll two dice. A result of 6 or less means you almost teleport into a solid object, so the Power fails. When that happens, you reappear in your original location and the shock knocks you un/svgcious for the rest of the scene (you can spend 1 Resolve to remain /svgcious). Each use of this Power is a move, no matter how far you travel. However, you can spend 1 Resolve to teleport twice in one page, provided you use 1 action and the total distance covered doesn't exceed the maximum distance you can teleport.</p><table><tbody><tr><td><p><span style=\"font-size: large\"><strong>Rank</strong></span></p></td><td><p><span style=\"font-size: large\"><strong>Distance</strong></span></p></td><td data-colwidth=\"114\"><p><span style=\"font-size: large\"><strong>Rank</strong></span></p></td><td><p><span style=\"font-size: large\"><strong>Distance</strong></span></p></td></tr><tr><td><p><strong>1d-2d</strong></p></td><td><p>50 ft</p></td><td data-colwidth=\"114\"><p><strong>15d-17d</strong></p></td><td><p>1,000 miles</p></td></tr><tr><td><p><strong>3d-5d</strong></p></td><td><p>500 ft</p></td><td data-colwidth=\"114\"><p><strong>18d-20d</strong></p></td><td><p>Planetary</p></td></tr><tr><td><p><strong>6d-8d</strong></p></td><td><p>1 mile</p></td><td data-colwidth=\"114\"><p><strong>21d-23d</strong></p></td><td><p>Orbital</p></td></tr><tr><td><p><strong>9d-11d</strong></p></td><td><p>10 miles</p></td><td data-colwidth=\"114\"><p><strong>24d-26d</strong></p></td><td><p>Lunar</p></td></tr><tr><td><p><strong>12d—14d</strong></p></td><td><p>100 miles</p></td><td data-colwidth=\"114\"><p style=\"text-align: center;\">———</p></td><td><p style=\"text-align: center;\">———</p></td></tr></tbody></table>",
+        "rank": 6,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "power",
+        "source": "super",
+        "range": "self",
+        "shortDescription": "Teleportation",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "agility",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793556392406,
+        "modifiedTime": 1793556401595,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.agGJN6o3YTdRBqKH",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "uDYaEhGeJjzywjnO",
+      "sort": 0
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Telepathy",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/psychic-waves.svg",
+      "system": {
+        "description": "<p>You can read minds and transmit your thoughts to anyone within Distant Range. You can sense sentient minds within range, but other telepaths can cloak their mental presence if they wish. You must make an opposed Telepathy roll against a cloaked telepath to sense them. You can also read a person's surface thoughts by making a Telepathy roll against the higher of their Willpower or Telepathy rank, although telepaths can sense this. Last, you can probe a person's memories for specific information by making a Telepathy roll against the higher of their Willpower or Telepathy rank. This takes a few minutes of absolute concentration, and even non-telepaths can feel when someone is digging through their memories. A successful mind probe reveals regular memories, repressed memories, and even original memories that have been altered in some way and can be restored if desired.</p>",
+        "rank": 3,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "power",
+        "range": "ranged",
+        "shortDescription": "Telepathy",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "agility",
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Mind Link (Telepathy)",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> You can link a number of minds equal to your Power rank so that everyone can telepathically communicate with everyone else. Linked characters must remain within Extreme Range of you to access the mind link.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "Sq8dZM427B4hSGcf",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.0.2.a",
+            "createdTime": 1793556428871,
+            "modifiedTime": 1793556428871,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793556414279,
+        "modifiedTime": 1793556420785,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.3hgixwL06pnKAolF",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "emyW1thNUa8Xq13J",
+      "sort": 0
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Force Field",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/bubble-field.svg",
+      "system": {
+        "description": "<p>You can project a force field that repels damage. Characters protected by the force field can use your Power rank as a passive defense against both physical attacks and energy attacks, and are completely immune to such attacks if their attack rank is less than or equal to half your Force Field rank. When dealing with Minions, use their unmodified Threat rank as their attack rank when determining if protected characters are immune to their attacks. This Power blocks physical objects and energy attacks. It does not affect ambient energy that isn't intense enough to inflict harm (ordinary sounds, room temperature, visible light, etc.), nor does it block indirect Power effects. For example, someone with Darkness could affect the environment across a force field. This Power does not affect mental attacks in any way.</p><p>You can shape your force field however you wish, anything from a flat plane to a bubble that protects you and everyone adjacent to you. Apply the Zone Pro to shield large areas, the Ranged Pro to shield things at a distance, or the Area Pro to shield large areas at a distance. You must spend an action to activate this Power, but you can then maintain it as a free action. You can maintain multiple force fields at the same time, but this lowers your effective Power rank by 1d per extra force field.</p>",
+        "rank": 10,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "toggleable": true,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "rank_type": "power",
+        "range": "self",
+        "shortDescription": "Force Field",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793556440132,
+        "modifiedTime": 1793556458459,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.TiEUj49XvjGdLYv8",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "RyCks2a4H4dwcDGc",
+      "sort": 3000000
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Telekinesis",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/psychic-waves.svg",
+      "system": {
+        "description": "<p>You can move objects at up to Distant Range with your mind. Use your Telekinesis rank as your effective Might when doing so. You can use this Power to attack, immobilize, lift, and toss beings and objects around. Telekinesis can also be used as an active defense against ranged attacks. Ranged physical attacks can be affected directly, but ranged energy attacks have to be blocked with physical objects — use the lesser of your Telekinesis rank or the Structure of the shielding object (or the Body of the shielding vehicle) when using this Power to defend yourself against energy attacks. You can control multiple objects at one time, but this lowers your effective rank by 1d per extra object controlled, and you still suffer the usual multiple action penalties if you perform more than one action per page.</p>",
+        "rank": 5,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 2,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "power",
+        "range": "ranged",
+        "shortDescription": "Telekinesis",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "agility",
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793556476572,
+        "modifiedTime": 1793556483539,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.oIf4ySTvrcRIPTCI",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "FLYcEaBBj4gKFK8H",
+      "sort": 0
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Total Recall",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/brain.svg",
+      "system": {
+        "description": "<p>You automatically remember anything you pay attention to, and you can make an Intellect roll against whatever threshold the GM decides to see if you noticed specific background details as well.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 3,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Total Recall",
+        "rank_type": "default",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793556522574,
+        "modifiedTime": 1793556522574,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.ylAHncg7BPnFWExn",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "Rl2xEfL5aIpKhpTA",
+      "sort": 800000
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Machine Control",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/robot-antennas.svg",
+      "system": {
+        "description": "<p>You can control machines and electronic devices at up to Distant Range. For example, you can use this Power to hack into a computer, deactivate a security camera, or remotely control a car. You can also substitute your Power rank for whatever Trait you'd normally use to operate the machine or device. You can control multiple machines at the same time, but every extra machine controlled lowers your effective Power rank by 1d, and you still suffer the usual -2d penalty if you use the Power to perform multiple attacks or actions in combat.</p>",
+        "rank": 6,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "power",
+        "range": "ranged",
+        "shortDescription": "Machine Control",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "mgility",
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793556540252,
+        "modifiedTime": 1793556549828,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.I3UZLUewiT2duHy1",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "O9tbxkVYop6X7Thc",
+      "sort": 4400000
+    }
+  ],
+  "effects": [
+    {
+      "name": "Asleep",
+      "img": "icons/svg/sleep.svg",
+      "statuses": [
+        "sleep"
+      ],
+      "showIcon": 2,
+      "_id": "KyvXu7wlIOZTo83i",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "start": {
+        "time": 1954404039,
+        "combat": null,
+        "combatant": null,
+        "initiative": null,
+        "round": null,
+        "turn": null
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1794765313970,
+        "modifiedTime": 1794765313970,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "folder": "G3rhJHxzcs7jPZIV",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "prowlers-and-paragons",
+    "systemVersion": "F.2.1.0.a",
+    "createdTime": 1793555104027,
+    "modifiedTime": 1795547957381,
+    "lastModifiedBy": "6gnxVKImhfQOVGtF",
+    "compendiumSource": null,
+    "duplicateSource": "Actor.J29dinDT7xtSvuFW",
+    "exportSource": {
+      "worldId": "superhero-shenanigans",
+      "uuid": "Actor.ZiAVjQukvmvElbWY",
+      "coreVersion": "14.368",
+      "systemId": "prowlers-and-paragons",
+      "systemVersion": "F.2.1.1.a"
+    }
+  }
+}

@@ -1,0 +1,824 @@
+{
+  "folder": "avAehVzjDp7iIgs7",
+  "name": "HeartThrob",
+  "type": "character",
+  "img": "assets/Heroes/Art/jon/heroes/HeartThrob/HeartThrob-Fullview.webp",
+  "system": {
+    "health": {
+      "value": 7,
+      "max": 7
+    },
+    "edge": {
+      "value": 30
+    },
+    "biography": {
+      "misc": "",
+      "alias": "Hunter Vieux",
+      "description": "",
+      "motivation": "Wizardry and Rizz",
+      "quote": "\"I don't know what you said, but I reach out my hand to you w̵i̵t̵h̵ ̵t̵h̵e̵ ̵p̵e̵a̵c̵e̵ ̵a̵n̵d̵ ̵f̵r̵i̵e̵n̵d̵s̵h̵i̵p̵ ̵o̵f̵ ̵a̵l̵l̵ ̵o̵f̵ ̵E̵a̵r̵t̵h̵,̵ ̵M̵y̵ ̵n̵a̵m̵e̵ ̵i̵s̵ ̵R̵i̵c̵h̵a̵r̵d̵ ̵b̵u̵t̵ ̵m̵y̵ ̵f̵r̵i̵e̵n̵d̵s̵ ̵c̵a̵l̵l̵ ̵m̵e̵ Dick. ØLOLOLOLOLOLOLOLOLOLOLOLOLOLOLOLOLOL\"",
+      "connections": "<p><em><strong>😐︎❒︎✋︎⬧︎⧫︎□︎☞︎□︎❒︎ : Lover, not a fighter</strong></em></p>",
+      "details": "",
+      "origin": "<p>Obscure Starts: HeartThrob</p><p>Richard Ropes is an All American boy. The year is 1950 and young Richard is 12 years old and he has spent most of his day after school at his friend's house unsupervised. While the homework of the night did get done, each of them only doing half of it and copying the other half. Which meant they could spend more of the evening listening to music and whittling sticks with their pocket knives. When the sky started to darken Richard began the long bike home along the dirt roads flanked by farmer's fields. </p><p></p><p>He was half way home when a great ball of fire illuminated the sky, arcing across it before crashing into the ground with the sound of twisting metal and a loud bang. Well not sure what he could do Richard felt a strong sense of duty knowing he could try and help those injured in the crash and raced off into the fields, leaving his bike behind. He soon laid eyes on the flaming wreck. <br><br>The craft was a perfectly smooth oval surrounded by a crater and small pieces of flaming earth and burning corn. Despite the crash the oval appeared to be unharmed and still boasted a fine polish glowing like an ember. That was not even the strangest thing in the new clearing as pulling itself up the rim of the crater was a small gray man. He stood only 2 and a half feet tall. With big eyes all inky black. A bulbous head and thin limbs. The space man wore a most peculiar outfit: a purple wizard's hat and robe, covered with yellow stars and moons. Along with a fake white beard that went down half way on the aliens body. <br><br>Richard was shocked, paralyzed as he watched the space wizard slowly approach him. It waved at him and he felt himself wave back.  He could see no mouth but heard it speak to him in its alien language. It was high pitched and seemed to oscillate between an \"O\" and \"L\" sound. Though every so often there were words he could understand: Peace, Friendship, Power, Redemption, Nuclear Weapons, Environment and Hero. At this point the little man was less then an arms length away, as they stared into each other eyes. Richard reached out swallowing nervously \"I don't know what you said, but I reach out my hand to you with the peace and friendship of all of Earth, My name is Richard but my friends call me Dick\". The grey alien responded \"OLOLOLOLOLOLOLOLOLOLOLOLOLOLOLOLOLOL\" in an even high pitch then before, wrapping his tiny hand around Richard's pinky finger. With that Richard felt his whole body burned white hot but he couldn't scream. In an instant he was unconscious. <br><br>When Richard awoke it was morning, and taped to his clothes was a pamphlet written in what could only be described as strange hieroglyphics. At the end however was a crude drawing, surrounded in a heart was a taller stick figure labeled <em>Dick</em> and a shorter one labeled <em><strong>😐︎❒︎✋︎⬧︎⧫︎□︎☞︎□︎❒︎. </strong></em>Richard folded the pamphlet and ran back to his bike covered in morning dew. He pedaled hard and made it back home before his parents woke up. The rest of the day followed normally, though he couldn't pay attention in class thinking back to the events of the field and the pamphlet in his pocket. He wouldn't know it but that would start his path down of a super hero. <br><br>Richard would take on the superhero identity of The Blur when he transformed to his hero persona and fought evil, then taking the name Ultra-Teen, then when he aged out of that, Hot Rod then in the year 2000 he would change his hero persona one last time to HeartThrob. While his hero side was still as youthful as ever, ever aging past a 20 something. Richard was now 62 and starting to worry what his future might look like. He had fought Monkey Master and Red Lips hundreds of times. He had entered the Grand Amphitheater of Planet OLOLOL a hero as the alien space wizards chanted his name. He had fought  in the Global Hero War of 1987 vs the Sewer Gator People. But he couldn't do this forever he needed to retire or find a successor. He reached out to the space wizards to learn what could be done, when they had finally returned his message it was 2025. He knew how to transfer the power and what would be a worthy vessel for it to flow into so he posted on the internet a simple message. <em>$$ Need Red - Green Color blind male for life changing opportunity (20-30) $$. </em></p><p>With this he would find the man you know as HeartThrob, Hunter Vieux. The transfer did not go as planned. Richard dying of a massive heart attack before he could impart all his wisdom onto Hunter, including how to reach the alien space wizards. Also on top of that Hunter's powers are slightly different. No longer can he transform, he is always HeartThrob. His pheromones can bring forth any emotion not just lust. Richard was also more resistant against different attacks and the elements.  Almost all are compelled to think of him and and Richard as the same person and see nothing odd about a man being 20 for almost 60 years. Hunter joined Lodestar like his predecessor never did, continuing the fight against evil and hoping their resources can help him find those little grey space wizards. </p>"
+    },
+    "abilities": {
+      "agility": {
+        "value": 3,
+        "modifier": 0
+      },
+      "intellect": {
+        "value": 5,
+        "modifier": 0
+      },
+      "might": {
+        "value": 3,
+        "modifier": 0
+      },
+      "perception": {
+        "value": 8,
+        "modifier": 0
+      },
+      "toughness": {
+        "value": 6,
+        "modifier": 0
+      },
+      "willpower": {
+        "value": 7,
+        "modifier": 0
+      }
+    },
+    "talents": {
+      "academics": {
+        "value": 6,
+        "modifier": 0
+      },
+      "charm": {
+        "value": 8,
+        "modifier": 0
+      },
+      "command": {
+        "value": 3,
+        "modifier": 0
+      },
+      "covert": {
+        "value": 5,
+        "modifier": 0
+      },
+      "investigation": {
+        "value": 6,
+        "modifier": 0
+      },
+      "medicine": {
+        "value": 6,
+        "modifier": 0
+      },
+      "professional": {
+        "value": 2,
+        "modifier": 0
+      },
+      "science": {
+        "value": 2,
+        "modifier": 0
+      },
+      "streetwise": {
+        "value": 2,
+        "modifier": 0
+      },
+      "survival": {
+        "value": 2,
+        "modifier": 0
+      },
+      "technology": {
+        "value": 4,
+        "modifier": 0
+      },
+      "vehicles": {
+        "value": 2,
+        "modifier": 0
+      }
+    },
+    "package_applied": "hero",
+    "startingResolveOverride": false,
+    "resolve": {
+      "value": 4,
+      "starting": 0,
+      "derived": 4,
+      "max": 0
+    },
+    "resolveFromOtherSources": 0,
+    "gear": {
+      "misc": ""
+    },
+    "healthOverride": false,
+    "halveHealth": false,
+    "edgeOverride": false,
+    "earnedHeroPoints": 11,
+    "heroPointsOverride": false,
+    "baseHeroPoints": 125,
+    "traitCapOverride": false,
+    "traitCap": 12,
+    "hideActorDetails": "none"
+  },
+  "prototypeToken": {
+    "name": "HeartThrob",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "assets/Heroes/Art/jon/heroes/HeartThrob/HeartThrob-Fullview.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "about-face": {
+        "indicatorDisabled": false,
+        "flipOrRotate": "flip-h",
+        "facingDirection": "right",
+        "rotationOffset": 0
+      }
+    },
+    "randomImg": true,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "folder": "gH7BTDe00mlTUORk",
+      "name": "Electric Punch",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/punch-blast.svg",
+      "system": {
+        "description": "<h3><span style=\"color: rgb(255, 0, 0)\"><strong>!!WARNING!!</strong></span> : If using Strike with baseline @UUID[Compendium.pandp-ue-compendia.pandp-ue-powers.Item.Ol0iWBaYjFwUuS8o], you have to manually track the rank of Martial Arts by checking the \"Special Base Value\" toggle in Attributes.</h3><p>You have some kind of damaging close combat attack like claws, energized fists, or a unique melee weapon. You can use this Power to both perform and defend yourself against close combat attacks. You must specify the kind of damage inflicted when you buy this Power (unless you apply the Weapons Con discussed below). Occasionally, a more descriptive term may be used when the Power inflicts physical damage. For example, Strike (Bite) or Strike (Claws) may be used in place of Strike (Physical). This is purely for flavor and has no mechanical effect.</p>",
+        "rank": 6,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "baseline",
+        "source": "super",
+        "range": "touch",
+        "shortDescription": "Strike",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "might",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796102736415,
+        "modifiedTime": 1796102754048,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "giQ7PC6Q4Rt6ks6M",
+      "sort": 50000
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Lust",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/broken-heart.svg",
+      "system": {
+        "description": "<p>You can cause anyone within range to experience an overwhelming emotion or mental state such as anger, confusion, fear, love, lust, or sadness by making an Emotion Control roll against their Willpower. The GM determines how the target reacts based on the circumstances and the feeling generated, but the emotion can run from mild to overwhelming and the reaction is often powerful and irrational.</p>",
+        "rank": 10,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "rank_type": "power",
+        "range": "ranged",
+        "shortDescription": "Emotion Control",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Pheromones (Emotion Control)",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> Your Power is chemical in nature. Characters use the greater of their Toughness or Willpower to resist it. Additionally, characters who don't breathe are immune to this Power, as are those protected by life support systems or immune to toxins.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "mwE8LDvYkkNtO24X",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1796102861223,
+            "modifiedTime": 1796102861223,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796102816771,
+        "modifiedTime": 1796102922447,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "xoRSP1R0STESCSK1",
+      "sort": 3700000
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Lightning Bend",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/shield-reflect.svg",
+      "system": {
+        "description": "<p>You can deflect and redirect ranged attacks (but not area attacks). Decide whether you can deflect physical attacks or energy attacks when you select this Power (pick one). You can use your Deflection rank as an active defense against that type of attack. Whenever such an attack fails to harm you, you can spend a free action to immediately redirect it using the lesser of the attack's rank or your Deflection rank to make your attack roll.</p><p>You can deflect any number of attacks without penalty, but you suffer a cumulative -2d penalty on your rolls to redirect these attacks if you try to redirect two or more on the same page. If you wish, you can double the cost of this Power and spend 2 Hero Points per rank to be able to deflect both physical attacks and energy attacks by using the @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.SElre0Q0W38vZrYL] pro.</p>",
+        "rank": 7,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "rank_type": "power",
+        "source": "super",
+        "range": "self",
+        "shortDescription": "Deflection",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Only X (Deflection)",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> You can only deflect one specific type of object or energy (pick one)</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -4,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "1EqwkZrGtYtgHBIC",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1796102945033,
+            "modifiedTime": 1796102945033,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796102883932,
+        "modifiedTime": 1796102932080,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "vqJfvzCen1Wn1GsU",
+      "sort": 2100000
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Super Speed",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/sprint.svg",
+      "system": {
+        "description": "<p>You move at spandpuman speed. This works like any other Travel Power and then some. You can run at Power rank speed, your Agility effectively equals your Super Speed rank, and your Edge equals your Super Speed rank times 3. You can use this Power to perform and defend yourself against close combat attacks. You can also substitute Super Speed for Might when defending yourself in grappling combat. If you have Super Speed at 9d or greater, you gain a number of benefits: you can cross 2 range classes per page in combat, you can run across water and up walls, you defeat 2 Minions per net success when targeting them in close combat, and you effectively gain the Quick Change and Vanish Powers. You can compare your speed to the 10 mile-per-hour speed of an ordinary person to gauge how fast you really are and how quickly you can perform mundane tasks. For example, 9d Super Speed lets you run 1,000 miles per hour, making you roughly 100 times faster than an ordinary puman being.</p><p></p><ul><li><p>2500 MPH, Move 2 distance, Quick change & Vanish</p></li><li><p>Close Combat Defend</p></li></ul>",
+        "rank": 10,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 3,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "power",
+        "range": "self",
+        "shortDescription": "Super Speed",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "agility",
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796102984950,
+        "modifiedTime": 1796103061214,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "77awJdIRO9MQq5YC",
+      "sort": 0
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Radar",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/radar-sweep.svg",
+      "system": {
+        "description": "<p>You have some kind of radar sense that provides a three-dimensional image of your surroundings. This doesn't let you see flat images like print, pictures, or video displays.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 3,
+        "toggleable": true,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Radar",
+        "rank_type": "default",
+        "source": "super",
+        "range": "self",
+        "connected_ability": "perception",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796103081603,
+        "modifiedTime": 1796103081604,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "CTK64bEyxVG3pvbQ",
+      "sort": 1000000
+    },
+    {
+      "folder": "agHIudcFkLwSAOHc",
+      "name": "Immunity",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/shield-reflect.svg",
+      "system": {
+        "description": "<p>You are immune to certain attacks, conditions, effects, energies, hazards, or Powers. (Add a misc Immunity PROs and Edit them).</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 0,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Immunity",
+        "rank_type": "default",
+        "source": "innate",
+        "range": "self",
+        "connected_ability": "toughness",
+        "free": true,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Immunity to Electricity",
+          "description": "<p>• <strong>Energy Electricity</strong>: You are immune to Electricity.</p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "type": "custom",
+                "value": 3,
+                "phase": "initial",
+                "priority": null
+              },
+              {
+                "key": "cost_per_rank",
+                "type": "custom",
+                "value": 0,
+                "phase": "initial",
+                "priority": null
+              },
+              {
+                "key": "kind",
+                "type": "custom",
+                "value": "pro",
+                "phase": "initial",
+                "priority": null
+              }
+            ]
+          },
+          "_id": "PN7jtnQQfg91dmbw",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1796103114008,
+            "modifiedTime": 1796103154908,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796103094850,
+        "modifiedTime": 1796103094850,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "ltHVQiPgKrJ5kcuh",
+      "sort": 100000
+    },
+    {
+      "name": "Fame",
+      "type": "perk",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "",
+        "cost": 3
+      },
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796103206659,
+        "modifiedTime": 1796103206659,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "0RYI4O0JcFIzWlIa",
+      "sort": 300000
+    },
+    {
+      "name": "Red/Green (Color Blind)",
+      "type": "flaw",
+      "_id": "Ojw8Oyz55heArKvZ",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796103258534,
+        "modifiedTime": 1796103311609,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Meet Space Wizards (Hidden Agenda)",
+      "type": "flaw",
+      "_id": "PDwXiexkeOKXuWLR",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796103289658,
+        "modifiedTime": 1796103303055,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Mistaken Identity",
+      "type": "flaw",
+      "system": {
+        "description": "<p>Legacy Hero Was a different guy for 50+ years, hero form looks the same</p>"
+      },
+      "_id": "TCZFUxVgtgfTBxUJ",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796103320982,
+        "modifiedTime": 1796103336156,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "prowlers-and-paragons",
+    "systemVersion": "F.2.1.0.a",
+    "createdTime": 1796102598430,
+    "modifiedTime": 1796344468837,
+    "lastModifiedBy": "6gnxVKImhfQOVGtF",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "superhero-shenanigans",
+      "uuid": "Actor.dRJNTSAI99E2cUW9",
+      "coreVersion": "14.368",
+      "systemId": "prowlers-and-paragons",
+      "systemVersion": "F.2.1.1.a"
+    }
+  }
+}

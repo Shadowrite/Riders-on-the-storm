@@ -1,0 +1,899 @@
+{
+  "folder": "mZ5TTUAXCgTtzuhc",
+  "name": "Void Frame",
+  "type": "character",
+  "img": "assets/Heroes/Art/vavilonica/heroes/Void%20Ranger/Void%20Frame/Void%20Frame-fullview.webp",
+  "system": {
+    "health": {
+      "value": 12,
+      "max": 12
+    },
+    "edge": {
+      "value": 7
+    },
+    "biography": {
+      "misc": "",
+      "alias": "",
+      "description": "",
+      "motivation": "",
+      "quote": "",
+      "connections": "",
+      "details": "",
+      "origin": ""
+    },
+    "abilities": {
+      "agility": {
+        "value": 0,
+        "modifier": 0
+      },
+      "intellect": {
+        "value": 0,
+        "modifier": 0
+      },
+      "might": {
+        "value": 0,
+        "modifier": 0
+      },
+      "perception": {
+        "value": 0,
+        "modifier": 0
+      },
+      "toughness": {
+        "value": 0,
+        "modifier": 0
+      },
+      "willpower": {
+        "value": 0,
+        "modifier": 0
+      }
+    },
+    "talents": {
+      "academics": {
+        "value": 0,
+        "modifier": 0
+      },
+      "charm": {
+        "value": 0,
+        "modifier": 0
+      },
+      "command": {
+        "value": 0,
+        "modifier": 0
+      },
+      "covert": {
+        "value": 0,
+        "modifier": 0
+      },
+      "investigation": {
+        "value": 0,
+        "modifier": 0
+      },
+      "medicine": {
+        "value": 0,
+        "modifier": 0
+      },
+      "professional": {
+        "value": 0,
+        "modifier": 0
+      },
+      "science": {
+        "value": 0,
+        "modifier": 0
+      },
+      "streetwise": {
+        "value": 0,
+        "modifier": 0
+      },
+      "survival": {
+        "value": 0,
+        "modifier": 0
+      },
+      "technology": {
+        "value": 0,
+        "modifier": 0
+      },
+      "vehicles": {
+        "value": 0,
+        "modifier": 0
+      }
+    },
+    "package_applied": "",
+    "startingResolveOverride": false,
+    "resolve": {
+      "value": 0,
+      "starting": 0,
+      "derived": 0,
+      "max": 0
+    },
+    "resolveFromOtherSources": 0,
+    "gear": {
+      "misc": ""
+    },
+    "healthOverride": true,
+    "halveHealth": false,
+    "edgeOverride": true,
+    "earnedHeroPoints": 0,
+    "heroPointsOverride": false,
+    "baseHeroPoints": 125,
+    "traitCapOverride": false,
+    "traitCap": 12,
+    "hideActorDetails": "none"
+  },
+  "prototypeToken": {
+    "name": "Void Frame",
+    "displayName": 30,
+    "actorLink": true,
+    "width": 3.7,
+    "height": 3.7,
+    "depth": 1,
+    "texture": {
+      "src": "assets/Heroes/Art/vavilonica/heroes/Void%20Ranger/Void%20Frame/Void%20Frame-fullview.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "height",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 233.9726266148964,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 1,
+      "angle": 360,
+      "bright": 0,
+      "color": "#000000",
+      "coloration": 1,
+      "dim": 1,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 2,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": "walk",
+    "flags": {
+      "about-face": {
+        "indicatorDisabled": false,
+        "flipOrRotate": "global",
+        "facingDirection": "global",
+        "rotationOffset": 0,
+        "direction": 323.9726266148964,
+        "prevPos": {
+          "x": 2567,
+          "y": 1574
+        }
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "name": "Body",
+      "type": "power",
+      "system": {
+        "description": "",
+        "rank": 12,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "ignore_for_resolve": false,
+        "do_not_automate": false,
+        "shortDescription": "Body",
+        "rank_type": "power",
+        "source": "magic",
+        "range": "self"
+      },
+      "_id": "jVN48XB30hfqFAZd",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1",
+        "createdTime": 1796247728025,
+        "modifiedTime": 1796247962709,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Speed",
+      "type": "power",
+      "system": {
+        "description": "",
+        "rank": 7,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "ignore_for_resolve": false,
+        "do_not_automate": false,
+        "shortDescription": "Speed",
+        "rank_type": "power",
+        "source": "magic",
+        "range": "self"
+      },
+      "_id": "EVmxQm1bomISXqP3",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1",
+        "createdTime": 1796247754313,
+        "modifiedTime": 1796247968899,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Control",
+      "type": "power",
+      "system": {
+        "description": "",
+        "rank": 7,
+        "baseline_scaling_options": {},
+        "cost": 2,
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "ignore_for_resolve": false,
+        "do_not_automate": false,
+        "rank_type": "power",
+        "source": "magic",
+        "range": "self",
+        "shortDescription": "Control"
+      },
+      "_id": "yCCVpkd1gdWfF8Rb",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796247795943,
+        "modifiedTime": 1796352649595,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Weapons",
+      "type": "power",
+      "system": {
+        "description": "",
+        "rank": 12,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "ignore_for_resolve": false,
+        "do_not_automate": false,
+        "rank_type": "power",
+        "source": "magic",
+        "range": "self",
+        "shortDescription": "Weapons"
+      },
+      "_id": "FpdPnC5OmPwDPXCv",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1",
+        "createdTime": 1796247930649,
+        "modifiedTime": 1796247986354,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "6 PASSENGERS",
+      "type": "perk",
+      "system": {
+        "description": "",
+        "cost": 1
+      },
+      "_id": "bkvLJA1pHCB4ZX8c",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796351687086,
+        "modifiedTime": 1796351897791,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Cargo Hold",
+      "type": "perk",
+      "system": {
+        "description": "",
+        "cost": 2
+      },
+      "_id": "2l9GLLqRS3E7e8R8",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796351891847,
+        "modifiedTime": 1796351910325,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Mecha",
+      "type": "power",
+      "system": {
+        "description": "<p>Might for Non Attacks</p>",
+        "rank": 12,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "ignore_for_resolve": false,
+        "do_not_automate": false,
+        "rank_type": "power",
+        "source": "magic",
+        "range": "self",
+        "shortDescription": "Mecha"
+      },
+      "_id": "SAOnmkavJ0X7f7pe",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796351944424,
+        "modifiedTime": 1796352318618,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "VOID SHIFT",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/all-for-one.svg",
+      "system": {
+        "description": "<p>You possess a versatile ability that lets you mimic other Powers at this Power's rank. You can mimic any number of Powers per page, and you can switch between them in an instant, but each use of this Power after the first on the same page lowers your effective Omni-Power rank by 1d for the rest of that page. For these purposes, a \"use\" is any action, movement, or challenge roll involving this Power.</p><p>This reduction /svcerns how often you use this Power in one page; it has nothing to do with how many actions you perform. Accordingly, if you use this Power to perform 2 or more attacks on the same page, you also suffer the usual multiple action penalty on your attack rolls (see Chapter 4).</p><p>Powers with a default rank can only be mimicked if your current Omni-Power rank equals or exceeds their cost in Hero Points. For example, you need at least 3d Omni-Power to mimic Light because that Power costs 3 Hero Points. Omni-Power cannot be used to mimic Alternate Form, Determination, Inanimate, Life Drain, Luck, Nullify, Power Absorption, Power Mimicry, Preparation, Slay, or Time Stop.</p><p>You can apply Pros to the Powers you mimic by spending 1 Resolve per Pro, or 2 Resolve for Pros that cost at least 4 Hero Points. If you spend Hero Points to apply a Pro to this Power overall, you can apply it to any Power you mimic without spending Resolve. Cons can only be applied to this Power overall and affect all Powers you mimic. For example, if you apply the Signature Con to this Power, every Power you mimic will have the Signature Con.</p><p>There are two types of Omni-Powers: narrow and broad. Narrow Omni-Powers can imitate a limited set of abilities, and cost 3 Hero Points per rank. Broad Omni-Powers can imitate a wide array of abilities, and cost 5 Hero Points per rank. You must describe what your Omni-Power does when you select it by choosing whether or not to apply @UUID[Compendium.pandp-ue-compendia.pandp-ue-cons.Item.amlAOTiYNhXK26T9] so that both you and your GM understand what it can and can't do. This is especially important for broad Omni-Powers, which often do many things but should never let you do everything. GMs are free to limit or prohibit this Power.</p>",
+        "rank": 12,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 5,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "power",
+        "source": "super",
+        "range": "special",
+        "shortDescription": "Omni Power",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "agility",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Severely Limited",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power is severely less effective, potent, or useful than usual. Use this Con as a catch-all when nothing else seems appropriate.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -4,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "Dj2CIRp6jqQN3VQi",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": 1796352615256,
+            "modifiedTime": 1796352615256,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Narrow (Omni Power)",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> This Omni Power is narrow.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": -2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "lUveGBh3qVbJmxED",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": 1796353018678,
+            "modifiedTime": 1796353018678,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796351975098,
+        "modifiedTime": 1796352272914,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "uOsON15wZC9HLI1G",
+      "sort": 500000
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "VOID JUMP",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/portal.svg",
+      "system": {
+        "description": "<p>You can travel to other dimensions. Although it involves travel, you must spend an action to use this Power. The first time you travel to an unfamiliar dimension, you arrive at a random location determined by the GM. After that, you return to where you were when you left, or you can spend 1 Resolve to arrive at another familiar location of your choosing. You can use this Power a number of times per issue equal to your Willpower without paying anything. Each use after that costs 1 Resolve.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 6,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Dimensional Travel",
+        "rank_type": "default",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false,
+        "source": "magic",
+        "range": "self"
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796351978367,
+        "modifiedTime": 1796352049866,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "PLQkYoCIKRSHuBdw",
+      "sort": 3400000
+    },
+    {
+      "name": "Flight",
+      "type": "perk",
+      "system": {
+        "description": "",
+        "cost": 2
+      },
+      "_id": "Jwh463tipOOsaZER",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796352071764,
+        "modifiedTime": 1796352160478,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Remote Control",
+      "type": "perk",
+      "system": {
+        "description": "",
+        "cost": 2
+      },
+      "_id": "ccnmErhLyAJkQQq0",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796352102066,
+        "modifiedTime": 1796352146317,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Personal",
+      "type": "perk",
+      "system": {
+        "description": "",
+        "cost": 2
+      },
+      "_id": "Nz1tqFPU9qI3acwp",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796352121633,
+        "modifiedTime": 1796352153770,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "effects": [
+    {
+      "name": "tokenprop",
+      "origin": "Actor.zmreX37JoDV64Ld8",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "transfer": false,
+      "disabled": false,
+      "_id": "Yww0a8cK4jsOnIKW",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.tokenprop.alt_token",
+            "type": "override",
+            "value": {
+              "x": 7.4,
+              "y": 7.4
+            },
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.tokenprop.def_token",
+            "type": "override",
+            "value": {
+              "x": 3.7,
+              "y": 3.7
+            },
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "start": {
+        "time": 1954411233,
+        "combat": null,
+        "combatant": null,
+        "initiative": null,
+        "round": null,
+        "turn": null
+      },
+      "description": "<p>Define Token Properties to be used by some macros</p><p></p><p>Available properties:</p><ul><li><p>system.tokenprop.alt_token : Format \"{\"x\":&lt;xval&gt;,\"y\":&lt;yval&gt;}\" : &lt;xval&gt; is the width of the token, &lt;yval&gt; is the height of token</p></li><li><p>system.tokenprop.def_token : Format \"{\"x\":&lt;xval&gt;,\"y\":&lt;yval&gt;}\" : &lt;xval&gt; is the width of the token, &lt;yval&gt; is the height of token</p></li></ul>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1796102136671,
+        "modifiedTime": 1796343426589,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "prowlers-and-paragons",
+    "systemVersion": "F.2.1.1.a",
+    "createdTime": 1796101922304,
+    "modifiedTime": 1796352998673,
+    "lastModifiedBy": "6gnxVKImhfQOVGtF",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "superhero-shenanigans",
+      "uuid": "Actor.nUpxNM4n8gaBCaPu",
+      "coreVersion": "14.368",
+      "systemId": "prowlers-and-paragons",
+      "systemVersion": "F.2.1.1.a"
+    }
+  }
+}

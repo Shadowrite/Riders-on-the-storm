@@ -1,0 +1,1833 @@
+{
+  "folder": "m3spTiZDCatlbbar",
+  "name": "SUPRAMAXZILLA",
+  "type": "character",
+  "img": "assets/Heroes/Art/anon/heroes/senKi/SUPRAMAXZILLA-Fullview.webp",
+  "system": {
+    "health": {
+      "value": 8,
+      "max": 8
+    },
+    "edge": {
+      "value": 12
+    },
+    "biography": {
+      "misc": "",
+      "alias": "Ein \"Kooki\" Saen",
+      "description": "",
+      "motivation": "",
+      "quote": "",
+      "connections": "",
+      "details": "<p>A vibrant 10 year old kid from a rich Business Family running Saen Labs., a Pharmaceutical and Armament research subsidiary of a large megacorp. The only child and heir to the only child of Saen Labs' founder and owner, Aiz Saen, Kooki's grandfather, he was assured of a overly cushy and protective life by his grandfather.</p><p>Around a couple years ago, Saen Labs had announced their discovery of a new mutagen, which they christened \"SL-ZM-119\", that displayed capabilities of transforming human tissue into something else, organic undoubtedly but, entirely unparalleled in nature, with extreme durability and the apparently the ability to produce a strange toxin.</p><p>A few days later, Saen Labs were attacked by a mysterious entity. An 8 year old Kooki, visiting his parents, watched them be ripped apart in front of him. He ran and hid, trying to survive as the building burned and crumbled around him, accidentally bolting himself inside the room containing the mutagen, ultimately losing consciousness in the smoke. When he came to, he was laying peacefully in a makeshift encampment by the side of a homeless old man, Dane Joe, who tended to him for a few days as he recovered. The old man denied being his savior, claiming he'd found him passed out near a Supermarket he enroached on regularly at night, but Kooki didn't listen. He took to calling him Grandpa Joe, much to Dane Joe's dismay as he tried to rid himself of the kid, returning him to his real Grandfather Aiz, but Kooki kept coming back, much to his real Grandfather's displeasure this time, and slowly Joe has learnt to tolerate his presence.</p>",
+      "origin": "<p>The mutagen, \"Velum\", formally called SL-ZM-119 by Saen Labs, bonded with Kooki and is gradually giving him powers. Cici is not aware of this, even though the Prima, Secunda and Tertia Romanettes are looking for the host of Velum.</p>"
+    },
+    "abilities": {
+      "agility": {
+        "value": 4,
+        "modifier": 0
+      },
+      "intellect": {
+        "value": 3,
+        "modifier": 0
+      },
+      "might": {
+        "value": 10,
+        "modifier": 0
+      },
+      "perception": {
+        "value": 8,
+        "modifier": 0
+      },
+      "toughness": {
+        "value": 5,
+        "modifier": 0
+      },
+      "willpower": {
+        "value": 10,
+        "modifier": 0
+      }
+    },
+    "talents": {
+      "academics": {
+        "value": 1,
+        "modifier": 0
+      },
+      "charm": {
+        "value": 1,
+        "modifier": 0
+      },
+      "command": {
+        "value": 1,
+        "modifier": 0
+      },
+      "covert": {
+        "value": 1,
+        "modifier": 0
+      },
+      "investigation": {
+        "value": 1,
+        "modifier": 0
+      },
+      "medicine": {
+        "value": 1,
+        "modifier": 0
+      },
+      "professional": {
+        "value": 1,
+        "modifier": 0
+      },
+      "science": {
+        "value": 1,
+        "modifier": 0
+      },
+      "streetwise": {
+        "value": 1,
+        "modifier": 0
+      },
+      "survival": {
+        "value": 2,
+        "modifier": 0
+      },
+      "technology": {
+        "value": 1,
+        "modifier": 0
+      },
+      "vehicles": {
+        "value": 1,
+        "modifier": 0
+      }
+    },
+    "package_applied": "",
+    "startingResolveOverride": false,
+    "resolve": {
+      "value": 3,
+      "starting": 0,
+      "derived": 3,
+      "max": 0
+    },
+    "resolveFromOtherSources": 1,
+    "gear": {
+      "misc": ""
+    },
+    "healthOverride": false,
+    "halveHealth": false,
+    "edgeOverride": false,
+    "earnedHeroPoints": 11,
+    "heroPointsOverride": false,
+    "baseHeroPoints": 125,
+    "traitCapOverride": false,
+    "traitCap": 12,
+    "hideActorDetails": "none"
+  },
+  "prototypeToken": {
+    "name": "SUPRAMAXZILLA",
+    "displayName": 30,
+    "actorLink": true,
+    "width": 1.5,
+    "height": 1.5,
+    "depth": 1,
+    "texture": {
+      "src": "assets/Heroes/Art/anon/heroes/senKi/SUPRAMAXZILLA-Fullview.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "height",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "about-face": {
+        "indicatorDisabled": false,
+        "flipOrRotate": "flip-h",
+        "facingDirection": "right",
+        "rotationOffset": 0
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "folder": "agHIudcFkLwSAOHc",
+      "name": "Senki",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/inner-self.svg",
+      "system": {
+        "description": "<p>You can turn into a different form. Create this form as a separate Hero (see below). Your alternate form can be of any power level up to but not higher than yours. For example, if you are a Standard Hero, your other form can be Street Level, Low Level, or Standard. This Power's cost varies depending on your other form's power level, as indicated on the Alternate Form table.</p><p>Your other form's power level only affects the number of Hero Points you have to create it, not its Trait Cap. Both forms must pay for this Power. As you gain extra Hero Points, you can spend them differently for each form. Buy this Power multiple times if you want multiple forms, but each form must pay this Power's total cost. For example, if you buy this Power twice to gain 2 alternate Standard forms, all three forms will have to pay the 24 Hero Points.</p><p>When creating alternate forms, you must give them their own Abilities, Talents, and Powers, although some of these Traits may share the same rank across multiple forms. Your various forms may share Perks and Flaws, or they might have their own. This varies by character. No matter how many forms you can assume, you only have one pool of Resolve: use the lowest Resolve among your various forms as your actual Resolve. For example, if you have two forms, one that would have 6 Resolve as a separate character and one that would have 1 Resolve as a separate character, you have 1 Resolve.</p><p><strong>Alternate Form Table</strong></p><hr><table><tbody><tr><td><p><span style=\"font-size: large\"><strong>Power Level</strong></span></p></td><td><p><span style=\"font-size: large\"><strong>Cost</strong></span></p></td></tr><tr><td><p>Street Level</p></td><td><p>4</p></td></tr><tr><td><p>Low Level</p></td><td><p>8</p></td></tr><tr><td><p>Standard</p></td><td><p>12</p></td></tr><tr><td><p>High Level</p></td><td><p>16</p></td></tr><tr><td><p>Legendary</p></td><td><p>20</p></td></tr><tr><td><p>Iconic</p></td><td><p>24</p></td></tr></tbody></table>",
+        "rank": 3,
+        "baseline_scaling_options": {},
+        "cost": 4,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Alternate Form",
+        "rank_type": "power",
+        "source": "super",
+        "range": "self",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Recharge",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power must recharge between uses. It can only be used once every 3 pages. In other words, once you use the Power, you can't use it again for the next 2 pages.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -4,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "3MrXVNb4Xe5ISI5h",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1795887444614,
+            "modifiedTime": 1795887444614,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1795887444614,
+        "modifiedTime": 1795888675901,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "tKjneZJvlrhfC94W",
+      "sort": 0
+    },
+    {
+      "folder": "agHIudcFkLwSAOHc",
+      "name": "subtermina",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/inner-self.svg",
+      "system": {
+        "description": "<p>You can turn into a different form. Create this form as a separate Hero (see below). Your alternate form can be of any power level up to but not higher than yours. For example, if you are a Standard Hero, your other form can be Street Level, Low Level, or Standard. This Power's cost varies depending on your other form's power level, as indicated on the Alternate Form table.</p><p>Your other form's power level only affects the number of Hero Points you have to create it, not its Trait Cap. Both forms must pay for this Power. As you gain extra Hero Points, you can spend them differently for each form. Buy this Power multiple times if you want multiple forms, but each form must pay this Power's total cost. For example, if you buy this Power twice to gain 2 alternate Standard forms, all three forms will have to pay the 24 Hero Points.</p><p>When creating alternate forms, you must give them their own Abilities, Talents, and Powers, although some of these Traits may share the same rank across multiple forms. Your various forms may share Perks and Flaws, or they might have their own. This varies by character. No matter how many forms you can assume, you only have one pool of Resolve: use the lowest Resolve among your various forms as your actual Resolve. For example, if you have two forms, one that would have 6 Resolve as a separate character and one that would have 1 Resolve as a separate character, you have 1 Resolve.</p><p><strong>Alternate Form Table</strong></p><hr><table><tbody><tr><td><p><span style=\"font-size: large\"><strong>Power Level</strong></span></p></td><td><p><span style=\"font-size: large\"><strong>Cost</strong></span></p></td></tr><tr><td><p>Street Level</p></td><td><p>4</p></td></tr><tr><td><p>Low Level</p></td><td><p>8</p></td></tr><tr><td><p>Standard</p></td><td><p>12</p></td></tr><tr><td><p>High Level</p></td><td><p>16</p></td></tr><tr><td><p>Legendary</p></td><td><p>20</p></td></tr><tr><td><p>Iconic</p></td><td><p>24</p></td></tr></tbody></table>",
+        "rank": 3,
+        "baseline_scaling_options": {},
+        "cost": 4,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Alternate Form",
+        "rank_type": "power",
+        "source": "super",
+        "range": "self",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Recharge",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power must recharge between uses. It can only be used once every 3 pages. In other words, once you use the Power, you can't use it again for the next 2 pages.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -4,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "3MrXVNb4Xe5ISI5h",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1795887444614,
+            "modifiedTime": 1795887444614,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1795887444614,
+        "modifiedTime": 1795890945208,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "ubXr5RXwb0Qsowi1",
+      "sort": 0
+    },
+    {
+      "name": "Grandpas (Relationship)",
+      "type": "flaw",
+      "_id": "4GznXlDIpiRw2wEX",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p><strong>Dane Joe and Aiz Saen</strong></p><p>You have important relationships in your life, often your friends and family (and maybe even pets). These people and or animals require your attention and occasionally need your help, sometimes to rescue them from the clutches of some Villain, and sometimes for other reasons. This common Flaw is a Plot Hook that grants you 1 extra point of Resolve at the start of every issue.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1795887444614,
+        "modifiedTime": 1795887444614,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Hiding Velum (Secret Identity)",
+      "type": "flaw",
+      "_id": "RHm8bN3KPThecfOZ",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>This is the iconic version of the Secret Flaw in most comic book superhero settings.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1795887444614,
+        "modifiedTime": 1795887444614,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "A Portable Computer",
+      "type": "weapon",
+      "system": {
+        "description": "",
+        "weapon_bonus": 0,
+        "ranged": true,
+        "override_cost": false,
+        "final_cost": 0
+      },
+      "_id": "AKzGmFmrbn5fbdc8",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1795887444614,
+        "modifiedTime": 1795887444614,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "name": "Monster (Frightening)",
+      "type": "flaw",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>You look downright scary. Most people flee in terror when they see you, and those who don't are often on edge in your presence. You earn a point of Resolve whenever this causes you problems.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1795887601432,
+        "modifiedTime": 1795887610203,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "mrtuqo0EK3GR6Vnl",
+      "sort": 700000
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Dormancy",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/night-sleep.svg",
+      "system": {
+        "description": "<p>You can enter a state of suspended animation and remain that way as long as you wish. You barely age and don't need to breathe, eat, or drink anything while hibernating. You remain fully aware of your surroundings in this state and can revive yourself anytime you wish.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Hibernation",
+        "rank_type": "default",
+        "range": "self",
+        "connected_ability": "perception",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1795887820657,
+        "modifiedTime": 1795888825526,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "7ZZ7Nc97dUCv7JSy",
+      "sort": 2500000
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Hard To Kill",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/strong.svg",
+      "system": {
+        "description": "<p>You are hard to kill. You can be killed, but it would take something extreme, like being beheaded, dissolved in acid, or tossed into a volcano. Although Heroes can't die in standard P&P, characters with this power know they're hard to kill and can be roleplayed that way. When playing a game in which Heroes can die, GMs should charge more for this power (anywhere from 3 to 6 Hero Points).</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Hard To Kill",
+        "rank_type": "default",
+        "connected_ability": "toughness",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "range": "self",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1795887848563,
+        "modifiedTime": 1795888833692,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "wzSI7zpF8WCa3wLM",
+      "sort": 2600000
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Instinct",
+      "type": "power",
+      "_id": "QBEfF5sLWlN5UxGk",
+      "img": "modules/pandp-ue-compendia/img/svg/blindfold.svg",
+      "system": {
+        "description": "<p>You don't rely on vision in combat. As a result, you suffer no penalties or adverse effects when fighting in the dark or against opponents you can't see, whatever the reason.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 3,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Blind Fighting",
+        "rank_type": "default",
+        "connected_ability": "perception",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "range": "self",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "sort": 3900000,
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1795887859248,
+        "modifiedTime": 1795888850650,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      }
+    },
+    {
+      "folder": "gH7BTDe00mlTUORk",
+      "name": "Maximum Claw X Super Thrash Core Attack DX Reloaded Plus R",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/punch-blast.svg",
+      "system": {
+        "description": "<p>You have some kind of damaging close combat attack like claws, energized fists, or a unique melee weapon. You can use this Power to both perform and defend yourself against close combat attacks. You must specify the kind of damage inflicted when you buy this Power (unless you apply the Weapons Con discussed below). Occasionally, a more descriptive term may be used when the Power inflicts physical damage. For example, Strike (Bite) or Strike (Claws) may be used in place of Strike (Physical). This is purely for flavor and has no mechanical effect.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "baseline",
+        "source": "super",
+        "range": "touch",
+        "shortDescription": "Strike",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "might",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1795887907000,
+        "modifiedTime": 1795888754189,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "TwU8wwS9QoUXJPFY",
+      "sort": 50000
+    },
+    {
+      "folder": "gH7BTDe00mlTUORk",
+      "name": "Scale Skin",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/breastplate.svg",
+      "system": {
+        "description": "<p>You have armor or a personal force field that repels damage. You can use this Power as a passive defense against physical attacks and energy attacks, regardless of the type of damage they inflict. You are completely immune to such attacks if their attack rank is less than or equal to half your Armor rank (unless they have the Penetrating Pro). When dealing with Minions, use their unmodified Threat rank as their attack rank when determining if you are immune to their attacks.</p>",
+        "rank": 8,
+        "baseline_scaling_options": {
+          "half_rank": true,
+          "special": false
+        },
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "rank_type": "baseline",
+        "source": "magic",
+        "range": "self",
+        "shortDescription": "Armor",
+        "connected_ability": "toughness",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.0.a",
+        "createdTime": 1795888010561,
+        "modifiedTime": 1795970326893,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "jA1y91TUKhUAFics",
+      "sort": 900000
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Destructo Cloud",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/energy-arrow.svg",
+      "system": {
+        "description": "<p>You can harm living targets you touch by making a Slay roll against their Toughness or one of their active defenses. If you wish, you can specify that your version of the Power is resisted with Willpower instead of Toughness, but active defenses will always apply as well. You inflict 2 points of damage per net success rolled. Armor has no effect on this Power.</p>",
+        "rank": 11,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 2,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "power",
+        "source": "super",
+        "range": "touch",
+        "shortDescription": "Slay",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "agility",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Selective",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power will not harm or affect anyone you don't want harmed or affected. If the Power can be used to perform area attacks or has an Area of Effect Pro, you can spend 1 Resolve whenever you make an area attack to target only select individuals in the area of effect.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 4,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "Q15gt4KhrYnmmlkI",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1795888336284,
+            "modifiedTime": 1795888336284,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Penetrating",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> This Pro applies to Powers that inflict physical or energy damage, and means they cut through physical objects like a hot knife through butter. Passive defenses are halved against the Power. Force fields are the exception; a target protected by the Force Field Power is immune to this effect. Active defenses are unaffected by this Pro. No Power can have this Pro and the @UUID[Compendium.pandp-ue-compendia.pandp-ue-cons.Item.h5zkaeDv74hihZ6m] Con.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 4,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "j0AwE68hzIy1jcCc",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1795888347605,
+            "modifiedTime": 1795888347605,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Overload",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> You can overload the Power, increasing its effective rank but burning it out in the process. You can increase the Power's rank by 3d or 6d for one page. If you increase it by 3d, you lose the Power for the rest of the scene. If you increase it by 6d, you lose the Power for the rest of the issue. If this Pro is applied to a Variant Power or to the original Power on which a Variant is based, it burns out the original Power and all Variants (whether or not they have this Pro) when used.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "gmyLJgc5D9iHUhZ8",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1795888386762,
+            "modifiedTime": 1795888386762,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Phase Shift",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power affects insubstantial and incorporeal targets as if they were solid. For example, characters using Powers like Gaseous Form, Liquid Form, and Phasing are considered solid when targeted by the Power. This also works in reverse, meaning that characters who are incorporeal (those using Phasing) can use the Power against ordinary solid targets. GMs are free to prohibit Heroes who can become incorporeal from using this Pro since it allows them to affect the physical world while remaining immune to physical attacks and effects. Of course, NPCs are not subject to this restriction.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 4,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "PpiPDuPbuK5OIirj",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1795888395798,
+            "modifiedTime": 1795888395798,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Cover Distant Range",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> This Pro applies to Zone Powers, letting you increase their area of effect dramatically. You can spend 1 Resolve to expand the Power's area of effect for the rest of the scene. You can affect everything within Distant Range (about 500 feet). You cannot apply this Pro to Powers that affect targets directly like Dazzle or Shockwave, but indirect Powers like Darkness, Illusions, Irritant, Light, Nullify, Slick, and Time Stop are perfectly valid.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 12,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "ne9Q03cZCnkp2XNc",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1795888433906,
+            "modifiedTime": 1795888433906,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "3 Charges per Scene",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power can only be used 3 times per scene. Powers with sustained effects like Invisibility or Phasing expend 1 use per page.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "rnQDt4AaKRWcp0Kw",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": 1796344824387,
+            "modifiedTime": 1796344824387,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Zone (on Touch)",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">  Zone gives you the option of targeting an area within 5 to 25 feet of you or an individual character and lets you vary the size of the area of effect each time you use the Power.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 4,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "hbYPan9s7dRSxVSm",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": 1796344837219,
+            "modifiedTime": 1796344837219,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1795888100618,
+        "modifiedTime": 1796344764627,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "GF0i3TJa0XKQhi2K",
+      "sort": 1300000
+    },
+    {
+      "folder": "4IJpIRFN5w5W2YoV",
+      "name": "Destructo Cannon",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/brain-stem.svg",
+      "system": {
+        "description": "<p>Variant of @UUID[Actor.7LQVnZgKXC7A8K5M.Item.GF0i3TJa0XKQhi2K](@UUID[Compendium.pandp-ue-compendia.pandp-ue-powers.Item.0taF6YmHlaYepJA6])</p>",
+        "rank": 11,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 2,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "power",
+        "source": "super",
+        "range": "special",
+        "shortDescription": "Variant",
+        "free": false,
+        "override_cost": true,
+        "final_cost": 3,
+        "connected_ability": "agility",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Independent",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power has a mind of its own, like a homing missile or a mechanical tentacle that can act of its own accord. The Power can operate like a separate character whenever you wish, acting when you do and using its rank to make any necessary challenge rolls. Although this leaves you free to take other actions without penalty, you can't use the Power on any page in which it acts independently.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 6,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "afhbgFaqVGqseHSU",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1795889731761,
+            "modifiedTime": 1795889731761,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Resisted",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> This Pro applies to Powers that inflict special effects and can be resisted with active defenses. It means the Power never misses or doesn't need to make contact. As a result, targets cannot use active defenses to resist the Power. This Pro is always subject to the GM's approval.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 6,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "yOYIhGdBrYI4Ot90",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1795889844162,
+            "modifiedTime": 1795889844162,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Ongoing",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> This Pro applies to Powers that inflict damage. It means the Power keeps inflicting damage after the initial attack, doing 1 extra point of damage at the beginning of the following page and continuing for a number of pages equal to the damage inflicted by the original attack. For example, if you hit a target with an ongoing attack and inflict 3 points of damage, the target will take 1 extra point of damage at the start of each of the next 3 pages. This effect isn't cumulative over multiple attacks: you always inflict only 1 point of damage per page, and you always use only the longest effective duration. Targets can spend 1 Resolve or forego their next turn to act to rid themselves of all ongoing attacks affecting them.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "type": "custom",
+                "value": 6,
+                "phase": "initial",
+                "priority": null
+              },
+              {
+                "key": "cost_per_rank",
+                "type": "custom",
+                "value": 0,
+                "phase": "initial",
+                "priority": null
+              },
+              {
+                "key": "kind",
+                "type": "custom",
+                "value": "pro",
+                "phase": "initial",
+                "priority": null
+              }
+            ]
+          },
+          "_id": "0FObwh08B6uz2NbU",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1795889850429,
+            "modifiedTime": 1795971628223,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Trap",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> You can trap an area or object with the Power. Once set, the trap is triggered by anyone who enters the area or handles the object incorrectly (or at all). Powers that affect others use their rank to make any necessary attack rolls when triggered. Each trap can run up to 15 feet long, cover an area up to 5 feet in diameter (or a single 5-foot by 5-foot square), or affect an object small enough to fit into this space. You can always trap a small part of a large object. Your Willpower equals the maximum number of traps you can have set at any time. Traps that have not been triggered vanish at the end of the current issue.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "tVE5Omf7OFlAu19X",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1795889975745,
+            "modifiedTime": 1795889975745,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Ricochet",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> This Pro applies to ranged attack Powers. It means you can bank the Power off multiple surfaces, letting you target enemies around corners or behind cover without suffering a penalty to your attack rolls. Additionally you can spend 1 Resolve to defeat twice as many Minions as usual, or 2 per net success rolled, by bouncing the Power off multiple enemies — this provides no additional benefit to attacks that already work this way (i.e., area attacks, Super Speed attacks, and Two-Fisted attacks). You can decide whether to spend Resolve after making your attack roll.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "oDvgGlgTZdDIYDDA",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1795890044161,
+            "modifiedTime": 1795890044161,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Affect Inanimate x3 [SUPER, MAGIC, TECH]",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> This Pro applies to Powers that affect only living beings. It means the Power can also affect one type of inanimate being; in other words, characters with the Inanimate Power from one Source x3 (SUPER, MAGIC, TECH). You can apply this Pro multiple times to affect different types of inanimate beings.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "type": "custom",
+                "value": 3,
+                "phase": "initial",
+                "priority": null
+              },
+              {
+                "key": "cost_per_rank",
+                "type": "custom",
+                "value": 0,
+                "phase": "initial",
+                "priority": null
+              },
+              {
+                "key": "kind",
+                "type": "custom",
+                "value": "pro",
+                "phase": "initial",
+                "priority": null
+              }
+            ]
+          },
+          "_id": "TBOmIqSLkeVDxZ4p",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": 1795971405784,
+            "modifiedTime": 1796345069753,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Ranged (from Touch/Zone)",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.871 0.15 154.449);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.723 -0.18885 0.110891 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-green-300 text-foreground bg-green-500/10\"><strong>PRO</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power can affect targets at Distant Range. When this Pro is applied to a Zone Power, the Power's area of effect no longer needs to be centered on the character using it.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 4,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "9P5ohKKo7fmS0S5n",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1795971794294,
+            "modifiedTime": 1795971794294,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Signature",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power leaves a residue, energy signature, or something else that can be detected by anyone who knows what to look for and traced back to you. Describe the specifics when you apply this Con.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -1,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "Dxtk42ZuiUoG618J",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1795971821201,
+            "modifiedTime": 1795971821201,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1795888147490,
+        "modifiedTime": 1796344738615,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "3gBGJrRMgtkVz9HI",
+      "sort": 0
+    }
+  ],
+  "effects": [
+    {
+      "name": "tokenprop",
+      "origin": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "transfer": false,
+      "disabled": false,
+      "_id": "4YjoTVv4ORcBnw1F",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.tokenprop.alt_token",
+            "type": "override",
+            "value": {
+              "x": 1.5,
+              "y": 1.5
+            },
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.tokenprop.def_token",
+            "type": "override",
+            "value": {
+              "x": 1.5,
+              "y": 3
+            },
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "start": {
+        "time": 1954393227,
+        "combat": "aVnw7US6CRElCJru",
+        "combatant": "PtPYBRzUpOSXNK11",
+        "initiative": 12,
+        "round": 5,
+        "turn": 4
+      },
+      "description": "<p>Define Token Properties to be used by some macros</p><p></p><p>Available properties:</p><ul><li><p>system.tokenprop.alt_token : Format \"{\"x\":&lt;xval&gt;,\"y\":&lt;yval&gt;}\" : &lt;xval&gt; is the width of the token, &lt;yval&gt; is the height of token</p></li><li><p>system.tokenprop.def_token : Format \"{\"x\":&lt;xval&gt;,\"y\":&lt;yval&gt;}\" : &lt;xval&gt; is the width of the token, &lt;yval&gt; is the height of token</p></li></ul>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796355195143,
+        "modifiedTime": 1796355275236,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.ease-of-use-effects.ActiveEffect.Yww0a8cK4jsOnIKW",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "prowlers-and-paragons",
+    "systemVersion": "F.2.1.1.a",
+    "createdTime": 1795887444614,
+    "modifiedTime": 1796355290595,
+    "lastModifiedBy": "6gnxVKImhfQOVGtF",
+    "compendiumSource": null,
+    "duplicateSource": "Actor.ySRxTiuJDLBbSZhp",
+    "exportSource": {
+      "worldId": "superhero-shenanigans",
+      "uuid": "Actor.7LQVnZgKXC7A8K5M",
+      "coreVersion": "14.368",
+      "systemId": "prowlers-and-paragons",
+      "systemVersion": "F.2.1.1.a"
+    }
+  }
+}

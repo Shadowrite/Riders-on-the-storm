@@ -1,0 +1,833 @@
+{
+  "name": "Tachyon GEAR",
+  "type": "character",
+  "img": "assets/Heroes/Art/ben/heroes/Tachyon/Tachyon-Fullview.webp",
+  "system": {
+    "health": {
+      "value": 5,
+      "max": 5
+    },
+    "edge": {
+      "value": 18
+    },
+    "biography": {
+      "misc": "",
+      "alias": "Danny Gonzalez",
+      "description": "<p>Possessed by a spirit as old as the first knuckle-dragging savage to decide to fling themselves atop a horse. She calls herself Celeridad, and although she's existed since the dawn of humanity, she's less wise and ancient and more possessive and seductive, given she's the call of the void made manifest.</p><p>When Tach isn't being poked and prodded at, he's usually at HQ delivering packages to keep Cele placated, or dropped into missions as a scout.</p>",
+      "motivation": "Trouble",
+      "quote": "\"At least I've got a positive attitude about my destructive habits.\" \"You better do some soul-searching ese, you might just find one.\"",
+      "connections": "<p>• Andrea, his older sister. Taught him how to drive. In a coma as a result of the same crash that gave him powers.</p><p>• Cele, short for Celeridad. The ancient tulpa born from the human drive to go beyond. Imagine an ex who wants you dead, except instead of texting you from unknown numbers, they're in your head, 24/7.</p>",
+      "details": "<p>• Restless, somethings always moving, his fingers picking at his sleeves, his heel tapping on the ground.</p><p>• Undersells everything.</p><p>• Always tired, yawns, permanent eyebags under helmet.</p>",
+      "origin": "<p>I've spent most of my life running. One day it all caught up to me. I was supposed to die in that wreck, but I've always been too lucky for my own good. Nowadays, I'm still running, faster than I ever have before, except the thing that's hitched a ride inside of me keeps telling me to go even faster.</p>"
+    },
+    "abilities": {
+      "agility": {
+        "value": 1,
+        "modifier": 0
+      },
+      "intellect": {
+        "value": 3,
+        "modifier": 0
+      },
+      "might": {
+        "value": 5,
+        "modifier": 0
+      },
+      "perception": {
+        "value": 3,
+        "modifier": 0
+      },
+      "toughness": {
+        "value": 4,
+        "modifier": 0
+      },
+      "willpower": {
+        "value": 4,
+        "modifier": 0
+      }
+    },
+    "talents": {
+      "academics": {
+        "value": 1,
+        "modifier": 0
+      },
+      "charm": {
+        "value": 1,
+        "modifier": 0
+      },
+      "command": {
+        "value": 1,
+        "modifier": 0
+      },
+      "covert": {
+        "value": 2,
+        "modifier": 0
+      },
+      "investigation": {
+        "value": 2,
+        "modifier": 0
+      },
+      "medicine": {
+        "value": 1,
+        "modifier": 0
+      },
+      "professional": {
+        "value": 1,
+        "modifier": 0
+      },
+      "science": {
+        "value": 1,
+        "modifier": 0
+      },
+      "streetwise": {
+        "value": 1,
+        "modifier": 0
+      },
+      "survival": {
+        "value": 1,
+        "modifier": 0
+      },
+      "technology": {
+        "value": 1,
+        "modifier": 0
+      },
+      "vehicles": {
+        "value": 4,
+        "modifier": 0
+      }
+    },
+    "package_applied": "",
+    "resolve": {
+      "value": 0,
+      "starting": 0,
+      "max": 0,
+      "derived": 11
+    },
+    "gear": {
+      "misc": ""
+    },
+    "healthOverride": false,
+    "halveHealth": false,
+    "edgeOverride": false,
+    "earnedHeroPoints": 11,
+    "hideActorDetails": "none",
+    "startingResolveOverride": true,
+    "resolveFromOtherSources": 0,
+    "heroPointsOverride": true,
+    "baseHeroPoints": 100,
+    "traitCapOverride": false,
+    "traitCap": 12
+  },
+  "prototypeToken": {
+    "name": "Tachyon",
+    "displayName": 30,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "assets/Heroes/Art/ben/heroes/Tachyon/Tachyon-Fullview.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "height",
+      "scaleX": -1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 290.8858014606931,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 2,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": "walk",
+    "flags": {
+      "about-face": {
+        "indicatorDisabled": false,
+        "flipOrRotate": "flip-h",
+        "facingDirection": "right",
+        "rotationOffset": 0,
+        "direction": 380.8858014606931,
+        "prevPos": {
+          "x": 90,
+          "y": 182
+        }
+      }
+    },
+    "randomImg": true,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Super Speed",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/sprint.svg",
+      "system": {
+        "description": "<p>You move at spandpuman speed. This works like any other Travel Power and then some. You can run at Power rank speed, your Agility effectively equals your Super Speed rank, and your Edge equals your Super Speed rank times 3. You can use this Power to perform and defend yourself against close combat attacks. You can also substitute Super Speed for Might when defending yourself in grappling combat. If you have Super Speed at 9d or greater, you gain a number of benefits: you can cross 2 range classes per page in combat, you can run across water and up walls, you defeat 2 Minions per net success when targeting them in close combat, and you effectively gain the Quick Change and Vanish Powers. You can compare your speed to the 10 mile-per-hour speed of an ordinary person to gauge how fast you really are and how quickly you can perform mundane tasks. For example, 9d Super Speed lets you run 1,000 miles per hour, making you roughly 100 times faster than an ordinary puman being.</p>",
+        "rank": 6,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 3,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "power",
+        "range": "self",
+        "shortDescription": "Super Speed",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "agility",
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793550285978,
+        "modifiedTime": 1793550295845,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.uu4wTy8LkTVOtn8O",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "tEPX1wVD98Cd0G5w",
+      "sort": 0
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Transformation",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/transform.svg",
+      "system": {
+        "description": "<p>You can reshape your gross physical form however you like. You have a number of Hero Points equal to your Power rank that can be used to temporarily raise your physical Abilities (Agility, Might, and Toughness) and to buy Powers that represent things like claws, extra limbs, fins, gills, spines, tentacles, tough hide, wings, and so on. No Trait can have a rank that exceeds the game's Trait Cap. For purposes of determining your Resolve (as discussed in Chapter 5), this Power's effective rank equals your Shapeshifting rank plus the greatest of your Agility, Might, or Toughness ranks.</p>",
+        "rank": 6,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 2,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "power",
+        "shortDescription": "Shapeshifting",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "agility",
+        "source": "magic",
+        "range": "self",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Degrades",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> This Con applies to Power Rank Powers and Baseline Rank Powers. It means the Power gets weaker the more you use it. Every use of the Power reduces its effective rank by 1d for the rest of the scene. When this Con applies to ongoing Powers like Aura, every page or fraction of a page is considered one use. All lost ranks are recovered between scenes.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "hKSIsLAYnUKN78zx",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.0.2.a",
+            "createdTime": 1793550328293,
+            "modifiedTime": 1793550328293,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793550315424,
+        "modifiedTime": 1793550337886,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.lCgo2KJD8WP57jsk",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "dpa2KRTcts8toWRr",
+      "sort": 1000000
+    },
+    {
+      "folder": "4IJpIRFN5w5W2YoV",
+      "name": "Determination",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/star-medal.svg",
+      "system": {
+        "description": "<p>Your determination is legendary, even for a Hero. You begin every issue with 1 extra point of Resolve for every 5 Hero Points you put into Determination. This Power has no rank and can't be absorbed, drained, mimicked, or affected by other abilities. Only Heroes can make use of this power.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 5,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "rank_type": "special",
+        "source": "innate",
+        "range": "self",
+        "shortDescription": "Determination",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793550348841,
+        "modifiedTime": 1793550348842,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.CJVWAcu7Tl1Vqdoh",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "yNXeq55w2pDq4yZ5",
+      "sort": 100000
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Hard To Kill",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/strong.svg",
+      "system": {
+        "description": "<p>You are hard to kill. You can be killed, but it would take something extreme, like being beheaded, dissolved in acid, or tossed into a volcano. Although Heroes can't die in standard P&P, characters with this power know they're hard to kill and can be roleplayed that way. When playing a game in which Heroes can die, GMs should charge more for this power (anywhere from 3 to 6 Hero Points).</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Hard To Kill",
+        "rank_type": "default",
+        "connected_ability": "toughness",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.QzQxQsLB4PqzLIlJ",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793550430074,
+        "modifiedTime": 1793550430075,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "rYBPdZFnhfF665j5",
+      "sort": 2600000
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "I regenerate BITCH!!",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/healing.svg",
+      "system": {
+        "description": "<p>You recover from injuries very quickly: you heal 1 point of damage per hour. If you get knocked un/svgcious, you awaken as soon as you heal 1 point of damage (if not revived sooner).</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 6,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Regeneration",
+        "rank_type": "default",
+        "source": "super",
+        "range": "self",
+        "connected_ability": "toughness",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793550433867,
+        "modifiedTime": 1793550462955,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.EHCD8AHNXW18TyRs",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "UOsRdfUX0jPxIUhz",
+      "sort": 1200000
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Rider Kick",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/knockout.svg",
+      "system": {
+        "description": "<p>You can emit a blinding flash that overwhelms the senses of all living beings within range, friend and foe alike, by making a Dazzle roll against their Willpower or one of their active defenses. Targets affected by this Power are stunned for one page (until after your next turn to act) and then blinded for whatever's left of the Power's duration. Stunned targets cannot move or perform actions. Blinded targets are affected as per Blind. Unlike most Powers, you can't use this on a target already suffering from its effects, so you can't stack the duration by attacking the same target multiple times.</p>",
+        "rank": 7,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Dazzle",
+        "rank_type": "power",
+        "source": "super",
+        "range": "zone",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Build Up",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power must build up over 2 pages before you can use it. You can't use the Power on the first or second page of the action, but you can use it on the third page and every page after that.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "2EHPJdHLfdRG4bhx",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.0.2.a",
+            "createdTime": 1793550530899,
+            "modifiedTime": 1793550530899,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "3 Charges per Scene",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power can only be used 3 times per scene. Powers with sustained effects like Invisibility or Phasing expend 1 use per page.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -2,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "3Ua2Q4opCWwVxcpl",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.0.2.a",
+            "createdTime": 1793550539949,
+            "modifiedTime": 1793550539949,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793550492693,
+        "modifiedTime": 1793550526354,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.8XBqcG5ZmUYxjZNi",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "xQjMHs7ISs5oJWZe",
+      "sort": 2000000
+    },
+    {
+      "name": "Compulsion (severe)",
+      "type": "flaw",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793550620744,
+        "modifiedTime": 1793550620744,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.world.pandp-ue-flaws.Item.ifjeMNz8lI01OiIp",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "p5aAJNIvSQ7JQzZC",
+      "sort": 200000
+    },
+    {
+      "folder": "agHIudcFkLwSAOHc",
+      "name": "REDLINE",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/inner-self.svg",
+      "system": {
+        "description": "<p>You can turn into a different form. Create this form as a separate Hero (see below). Your alternate form can be of any power level up to but not higher than yours. For example, if you are a Standard Hero, your other form can be Street Level, Low Level, or Standard. This Power's cost varies depending on your other form's power level, as indicated on the Alternate Form table.</p><p>Your other form's power level only affects the number of Hero Points you have to create it, not its Trait Cap. Both forms must pay for this Power. As you gain extra Hero Points, you can spend them differently for each form. Buy this Power multiple times if you want multiple forms, but each form must pay this Power's total cost. For example, if you buy this Power twice to gain 2 alternate Standard forms, all three forms will have to pay the 24 Hero Points.</p><p>When creating alternate forms, you must give them their own Abilities, Talents, and Powers, although some of these Traits may share the same rank across multiple forms. Your various forms may share Perks and Flaws, or they might have their own. This varies by character. No matter how many forms you can assume, you only have one pool of Resolve: use the lowest Resolve among your various forms as your actual Resolve. For example, if you have two forms, one that would have 6 Resolve as a separate character and one that would have 1 Resolve as a separate character, you have 1 Resolve.</p><p><strong>Alternate Form Table</strong></p><hr><table><tbody><tr><td><p><span style=\"font-size: large\"><strong>Power Level</strong></span></p></td><td><p><span style=\"font-size: large\"><strong>Cost</strong></span></p></td></tr><tr><td><p>Street Level</p></td><td><p>4</p></td></tr><tr><td><p>Low Level</p></td><td><p>8</p></td></tr><tr><td><p>Standard</p></td><td><p>12</p></td></tr><tr><td><p>High Level</p></td><td><p>16</p></td></tr><tr><td><p>Legendary</p></td><td><p>20</p></td></tr><tr><td><p>Iconic</p></td><td><p>24</p></td></tr></tbody></table>",
+        "rank": 3,
+        "baseline_scaling_options": {},
+        "cost": 4,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Alternate Form",
+        "rank_type": "power",
+        "source": "super",
+        "range": "self",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793550638040,
+        "modifiedTime": 1793550693037,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.ayA9x2XWqulN4g8G",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "2kSqciqQhGVDDNLN",
+      "sort": 0
+    },
+    {
+      "folder": "agHIudcFkLwSAOHc",
+      "name": "OVERCLOCK",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/inner-self.svg",
+      "system": {
+        "description": "<p>You can turn into a different form. Create this form as a separate Hero (see below). Your alternate form can be of any power level up to but not higher than yours. For example, if you are a Standard Hero, your other form can be Street Level, Low Level, or Standard. This Power's cost varies depending on your other form's power level, as indicated on the Alternate Form table.</p><p>Your other form's power level only affects the number of Hero Points you have to create it, not its Trait Cap. Both forms must pay for this Power. As you gain extra Hero Points, you can spend them differently for each form. Buy this Power multiple times if you want multiple forms, but each form must pay this Power's total cost. For example, if you buy this Power twice to gain 2 alternate Standard forms, all three forms will have to pay the 24 Hero Points.</p><p>When creating alternate forms, you must give them their own Abilities, Talents, and Powers, although some of these Traits may share the same rank across multiple forms. Your various forms may share Perks and Flaws, or they might have their own. This varies by character. No matter how many forms you can assume, you only have one pool of Resolve: use the lowest Resolve among your various forms as your actual Resolve. For example, if you have two forms, one that would have 6 Resolve as a separate character and one that would have 1 Resolve as a separate character, you have 1 Resolve.</p><p><strong>Alternate Form Table</strong></p><hr><table><tbody><tr><td><p><span style=\"font-size: large\"><strong>Power Level</strong></span></p></td><td><p><span style=\"font-size: large\"><strong>Cost</strong></span></p></td></tr><tr><td><p>Street Level</p></td><td><p>4</p></td></tr><tr><td><p>Low Level</p></td><td><p>8</p></td></tr><tr><td><p>Standard</p></td><td><p>12</p></td></tr><tr><td><p>High Level</p></td><td><p>16</p></td></tr><tr><td><p>Legendary</p></td><td><p>20</p></td></tr><tr><td><p>Iconic</p></td><td><p>24</p></td></tr></tbody></table>",
+        "rank": 3,
+        "baseline_scaling_options": {},
+        "cost": 4,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Alternate Form",
+        "rank_type": "power",
+        "source": "super",
+        "range": "self",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793550661425,
+        "modifiedTime": 1793550702163,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.ayA9x2XWqulN4g8G",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "Oa4LhwOxsRrHH3ff",
+      "sort": 0
+    }
+  ],
+  "effects": [],
+  "folder": "GQE796vpOpbqFRc5",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "prowlers-and-paragons",
+    "systemVersion": "F.2.1.1.a",
+    "createdTime": 1793543658751,
+    "modifiedTime": 1796344158477,
+    "lastModifiedBy": "6gnxVKImhfQOVGtF",
+    "compendiumSource": null,
+    "duplicateSource": "Actor.dapqwdYbJiZfHcIM",
+    "exportSource": {
+      "worldId": "superhero-shenanigans",
+      "uuid": "Actor.vTyyupnW2hCGK7DG",
+      "coreVersion": "14.368",
+      "systemId": "prowlers-and-paragons",
+      "systemVersion": "F.2.1.1.a"
+    }
+  }
+}

@@ -1,0 +1,1007 @@
+{
+  "folder": "m3spTiZDCatlbbar",
+  "name": "senKi",
+  "type": "character",
+  "img": "assets/Heroes/Art/anon/heroes/senKi/senKi-Fullview.webp",
+  "system": {
+    "health": {
+      "value": 9,
+      "max": 9
+    },
+    "edge": {
+      "value": 19
+    },
+    "biography": {
+      "misc": "",
+      "alias": "Ein \"Kooki\" Saen",
+      "description": "",
+      "motivation": "It's COOL!! And he wants to find his missing grandpa",
+      "quote": "--",
+      "connections": "",
+      "details": "<p>A vibrant 10 year old kid from a rich Business Family running Saen Labs., a Pharmaceutical and Armament research subsidiary of a large megacorp. The only child and heir to the only child of Saen Labs' founder and owner, Aiz Saen, Kooki's grandfather, he was assured of a overly cushy and protective life by his grandfather.</p><p>Around a couple years ago, Saen Labs had announced their discovery of a new mutagen, which they christened \"SL-ZM-119\", that displayed capabilities of transforming human tissue into something else, organic undoubtedly but, entirely unparalleled in nature, with extreme durability and the apparently the ability to produce a strange toxin.</p><p>A few days later, Saen Labs were attacked by a mysterious entity. An 8 year old Kooki, visiting his parents, watched them be ripped apart in front of him. He ran and hid, trying to survive as the building burned and crumbled around him, accidentally bolting himself inside the room containing the mutagen, ultimately losing consciousness in the smoke. When he came to, he was laying peacefully in a makeshift encampment by the side of a homeless old man, Dane Joe, who tended to him for a few days as he recovered. The old man denied being his savior, claiming he'd found him passed out near a Supermarket he enroached on regularly at night, but Kooki didn't listen. He took to calling him Grandpa Joe, much to Dane Joe's dismay as he tried to rid himself of the kid, returning him to his real Grandfather Aiz, but Kooki kept coming back, much to his real Grandfather's displeasure this time, and slowly Joe has learnt to tolerate his presence.</p>",
+      "origin": "<p>The mutagen, \"Velum\", formally called SL-ZM-119 by Saen Labs, bonded with Kooki and is gradually giving him powers. Cici is not aware of this, even though the Prima, Secunda and Tertia Romanettes are looking for the host of Velum.</p>"
+    },
+    "abilities": {
+      "agility": {
+        "value": 4,
+        "modifier": 0
+      },
+      "intellect": {
+        "value": 11,
+        "modifier": 0
+      },
+      "might": {
+        "value": 3,
+        "modifier": 0
+      },
+      "perception": {
+        "value": 8,
+        "modifier": 0
+      },
+      "toughness": {
+        "value": 8,
+        "modifier": 0
+      },
+      "willpower": {
+        "value": 10,
+        "modifier": 0
+      }
+    },
+    "talents": {
+      "academics": {
+        "value": 4,
+        "modifier": 0
+      },
+      "charm": {
+        "value": 8,
+        "modifier": 0
+      },
+      "command": {
+        "value": 3,
+        "modifier": 0
+      },
+      "covert": {
+        "value": 3,
+        "modifier": 0
+      },
+      "investigation": {
+        "value": 6,
+        "modifier": 0
+      },
+      "medicine": {
+        "value": 11,
+        "modifier": 0
+      },
+      "professional": {
+        "value": 3,
+        "modifier": 0
+      },
+      "science": {
+        "value": 9,
+        "modifier": 0
+      },
+      "streetwise": {
+        "value": 3,
+        "modifier": 0
+      },
+      "survival": {
+        "value": 3,
+        "modifier": 0
+      },
+      "technology": {
+        "value": 11,
+        "modifier": 0
+      },
+      "vehicles": {
+        "value": 3,
+        "modifier": 0
+      }
+    },
+    "package_applied": "superhero",
+    "startingResolveOverride": false,
+    "resolve": {
+      "value": 3,
+      "starting": 0,
+      "derived": 3,
+      "max": 0
+    },
+    "resolveFromOtherSources": 1,
+    "gear": {
+      "misc": ""
+    },
+    "healthOverride": false,
+    "halveHealth": false,
+    "edgeOverride": false,
+    "earnedHeroPoints": 11,
+    "heroPointsOverride": false,
+    "baseHeroPoints": 125,
+    "traitCapOverride": false,
+    "traitCap": 12,
+    "hideActorDetails": "none"
+  },
+  "prototypeToken": {
+    "name": "senKi",
+    "displayName": 30,
+    "actorLink": true,
+    "width": 0.7,
+    "height": 0.7,
+    "depth": 1,
+    "texture": {
+      "src": "assets/Heroes/Art/anon/heroes/senKi/senKi-Fullview.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.6,
+      "fit": "contain",
+      "scaleX": 0.85,
+      "scaleY": 0.85,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "about-face": {
+        "indicatorDisabled": false,
+        "flipOrRotate": "flip-h",
+        "facingDirection": "right",
+        "rotationOffset": 0
+      }
+    },
+    "randomImg": true,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "folder": "4IJpIRFN5w5W2YoV",
+      "name": "Observant",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/third-eye.svg",
+      "system": {
+        "description": "<h3><span style=\"color: rgb(255, 0, 0)\"><strong>!!WARNING!!</strong></span> : Currently auto evaluates to Perception+1, which is innacurate unless @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.dhqkpT0oI9FIRABe] is present. Use with discretion.</h3><p></p><p>Your senses are enhanced in some way. Select all the following that apply. Regardless of the options you select, Super Senses is always /svgidered a single Power with an effective rank equal to your Perception (or has a uses a Perception baseline if @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.dhqkpT0oI9FIRABe] is applied), whichever is greater.</p><h5>Available Senses(Apply as Pros):</h5><p>@UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.EketH2uOkE48oHdH], @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.bgDiAlj580op9nK4], @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.RarXDELNtXbZ27uP], @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.6J1Z1btpuENZa9wS], @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.mYDAv29OtHD2QvDo], @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.hPTJajko0IaS4Lo6], @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.Yfcr2B0mSCSD1gcW], @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.hvWV7VOPHmcxiL9m], @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.LrEj41wIaR45b8lq], @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.PSwIWOkOlU57BvAI], @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.ELhGDRgGFRo8zZve], @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.9nRUSOy0ihV2XGY5], @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.j6z1780GLvRCapWi], @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.1SfzB07e8dqCH1a1], @UUID[Compendium.pandp-ue-compendia.pandp-ue-pros.Item.wQTPfbctNhOmCnID]</p><p></p>",
+        "rank": 1,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": true,
+          "special_value": 7
+        },
+        "cost": 0,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "baseline",
+        "source": "super",
+        "range": "self",
+        "shortDescription": "Super Senses",
+        "free": true,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "perception",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Analytic X (Super Senses)",
+          "description": "<p>You can use one of your senses (pick one) to determine the basic physical properties of anything you concentrate on, including chemical composition and whether something is organic or inorganic.</p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 1,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "w1pn9iPyct6RY9FE",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": 1796349157548,
+            "modifiedTime": 1796349157548,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "name": "Lie Detection (Super Senses)",
+          "description": "<p>You can detect when someone within Close Range is lying. You might need to make a Perception roll if the person is somehow protected from this Power, but otherwise this is automatic.</p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": 3,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "pro",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "sJAWFjpskYIAhR7b",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": 1796349157551,
+            "modifiedTime": 1796349157551,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796349157547,
+        "modifiedTime": 1796349157547,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "Q672c6VcnFv1R2aj",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "folder": "gH7BTDe00mlTUORk",
+      "name": "Bad Company",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/eye-shield.svg",
+      "system": {
+        "description": "<p>You've honed your mental and spiritual defenses. Use Psi-Screen instead of Willpower when defending yourself against mental attacks and resisting mental damage and effects. Also, you know when someone tries to use Telepathy to read your surface thoughts, and you can use this Power to resist such attempts. You can also use this Power to resist attempts to probe your mind.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "baseline",
+        "range": "self",
+        "shortDescription": "Psi-Screen",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "willpower",
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796349157568,
+        "modifiedTime": 1796349157568,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "5yWpNBtOPnj4KgGj",
+      "sort": 200000,
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "folder": "agHIudcFkLwSAOHc",
+      "name": "SUPRAMAXZILLA",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/inner-self.svg",
+      "system": {
+        "description": "<p>You can turn into a different form. Create this form as a separate Hero (see below). Your alternate form can be of any power level up to but not higher than yours. For example, if you are a Standard Hero, your other form can be Street Level, Low Level, or Standard. This Power's cost varies depending on your other form's power level, as indicated on the Alternate Form table.</p><p>Your other form's power level only affects the number of Hero Points you have to create it, not its Trait Cap. Both forms must pay for this Power. As you gain extra Hero Points, you can spend them differently for each form. Buy this Power multiple times if you want multiple forms, but each form must pay this Power's total cost. For example, if you buy this Power twice to gain 2 alternate Standard forms, all three forms will have to pay the 24 Hero Points.</p><p>When creating alternate forms, you must give them their own Abilities, Talents, and Powers, although some of these Traits may share the same rank across multiple forms. Your various forms may share Perks and Flaws, or they might have their own. This varies by character. No matter how many forms you can assume, you only have one pool of Resolve: use the lowest Resolve among your various forms as your actual Resolve. For example, if you have two forms, one that would have 6 Resolve as a separate character and one that would have 1 Resolve as a separate character, you have 1 Resolve.</p><p><strong>Alternate Form Table</strong></p><hr><table><tbody><tr><td><p><span style=\"font-size: large\"><strong>Power Level</strong></span></p></td><td><p><span style=\"font-size: large\"><strong>Cost</strong></span></p></td></tr><tr><td><p>Street Level</p></td><td><p>4</p></td></tr><tr><td><p>Low Level</p></td><td><p>8</p></td></tr><tr><td><p>Standard</p></td><td><p>12</p></td></tr><tr><td><p>High Level</p></td><td><p>16</p></td></tr><tr><td><p>Legendary</p></td><td><p>20</p></td></tr><tr><td><p>Iconic</p></td><td><p>24</p></td></tr></tbody></table>",
+        "rank": 3,
+        "baseline_scaling_options": {},
+        "cost": 4,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Alternate Form",
+        "rank_type": "power",
+        "source": "super",
+        "range": "self",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Recharge",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power must recharge between uses. It can only be used once every 3 pages. In other words, once you use the Power, you can't use it again for the next 2 pages.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -4,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "3MrXVNb4Xe5ISI5h",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": 1796349157569,
+            "modifiedTime": 1796349157569,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796349157569,
+        "modifiedTime": 1796349157569,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "tKjneZJvlrhfC94W",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Eidetic Memory",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/brain.svg",
+      "system": {
+        "description": "<p>You automatically remember anything you pay attention to, and you can make an Intellect roll against whatever threshold the GM decides to see if you noticed specific background details as well.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 3,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Total Recall",
+        "rank_type": "default",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796349157570,
+        "modifiedTime": 1796349157570,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "wB8pmGaKaB5UAJ76",
+      "sort": 800000,
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "folder": "mNTOgdyr8EPsjfa3",
+      "name": "Polyglot",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/graduate-cap.svg",
+      "system": {
+        "description": "<p>All characters can speak one or two languages, but you speak a number of extra languages equal to your Intellect. You can select these languages ahead of time or during play.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Languages",
+        "rank_type": "default",
+        "range": "self",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796349157571,
+        "modifiedTime": 1796349157571,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF"
+      },
+      "_id": "uga4eZlMgplK2Ydj",
+      "sort": 1900000,
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Heir to Saen Labs (Wealth)",
+      "type": "perk",
+      "system": {
+        "description": "<p>Heir to Saen Labs</p>",
+        "cost": 3
+      },
+      "_id": "3252sFXZWXArHNTg",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796349157572,
+        "modifiedTime": 1796349157572,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "folder": "agHIudcFkLwSAOHc",
+      "name": "subterminal",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/inner-self.svg",
+      "system": {
+        "description": "<p>You can turn into a different form. Create this form as a separate Hero (see below). Your alternate form can be of any power level up to but not higher than yours. For example, if you are a Standard Hero, your other form can be Street Level, Low Level, or Standard. This Power's cost varies depending on your other form's power level, as indicated on the Alternate Form table.</p><p>Your other form's power level only affects the number of Hero Points you have to create it, not its Trait Cap. Both forms must pay for this Power. As you gain extra Hero Points, you can spend them differently for each form. Buy this Power multiple times if you want multiple forms, but each form must pay this Power's total cost. For example, if you buy this Power twice to gain 2 alternate Standard forms, all three forms will have to pay the 24 Hero Points.</p><p>When creating alternate forms, you must give them their own Abilities, Talents, and Powers, although some of these Traits may share the same rank across multiple forms. Your various forms may share Perks and Flaws, or they might have their own. This varies by character. No matter how many forms you can assume, you only have one pool of Resolve: use the lowest Resolve among your various forms as your actual Resolve. For example, if you have two forms, one that would have 6 Resolve as a separate character and one that would have 1 Resolve as a separate character, you have 1 Resolve.</p><p><strong>Alternate Form Table</strong></p><hr><table><tbody><tr><td><p><span style=\"font-size: large\"><strong>Power Level</strong></span></p></td><td><p><span style=\"font-size: large\"><strong>Cost</strong></span></p></td></tr><tr><td><p>Street Level</p></td><td><p>4</p></td></tr><tr><td><p>Low Level</p></td><td><p>8</p></td></tr><tr><td><p>Standard</p></td><td><p>12</p></td></tr><tr><td><p>High Level</p></td><td><p>16</p></td></tr><tr><td><p>Legendary</p></td><td><p>20</p></td></tr><tr><td><p>Iconic</p></td><td><p>24</p></td></tr></tbody></table>",
+        "rank": 3,
+        "baseline_scaling_options": {},
+        "cost": 4,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "shortDescription": "Alternate Form",
+        "rank_type": "power",
+        "source": "super",
+        "range": "self",
+        "connected_ability": "intellect",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "Recharge",
+          "description": "<p><span style=\"box-sizing:border-box;border:1px solid oklch(0.808 0.114 19.571);margin:0px;padding:0px;display:inline-flex;align-items:center;border-radius:6px;background-color:oklab(0.637 0.214213 0.1014 / 0.1);padding-inline:10px;padding-block:2px;font-size:12px;line-height:1.33333;--tw-font-weight:600;font-weight:600;color:oklch(0.967 0.003 264.46);transition-property:color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:0.15s;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);font-family:Saira, sans-serif;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" class=\"inline-flex items-center rounded-md px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border border-red-300 text-foreground bg-red-500/10\"><strong>CON</strong></span><span style=\"box-sizing:border-box;border:0px solid;margin:0px;padding:0px;scrollbar-width:thin;scrollbar-color:oklch(0.45 0.02 257) oklch(0.2706 0.025 256.85);color:oklch(0.967 0.003 264.46);font-family:Saira, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:oklch(0.2118 0.022 254.95);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"> The Power must recharge between uses. It can only be used once every 3 pages. In other words, once you use the Power, you can't use it again for the next 2 pages.</span></p>",
+          "transfer": false,
+          "system": {
+            "changes": [
+              {
+                "key": "cost_flat",
+                "value": -4,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "cost_per_rank",
+                "value": 0,
+                "type": "custom",
+                "phase": "initial"
+              },
+              {
+                "key": "kind",
+                "value": "con",
+                "type": "custom",
+                "phase": "initial"
+              }
+            ]
+          },
+          "_id": "3MrXVNb4Xe5ISI5h",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "origin": null,
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.1.a",
+            "createdTime": 1796349157575,
+            "modifiedTime": 1796349157575,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796349157574,
+        "modifiedTime": 1796349157574,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "ubXr5RXwb0Qsowi1",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Clumsy/Tripping (Slow)",
+      "type": "flaw",
+      "_id": "AwMK2EsnKHwCiC9i",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>You move slowly. You earn a point of Resolve whenever you choose to automatically fail an Agility roll involving speed or movement and the failure has negative consequences for you or your allies. This Flaw is almost meaningless if you have a Travel Power that compensates for it.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796349157576,
+        "modifiedTime": 1796349157576,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Grandpas (Relationship)",
+      "type": "flaw",
+      "_id": "4GznXlDIpiRw2wEX",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p><strong>Dane Joe and Aiz Saen</strong></p><p>You have important relationships in your life, often your friends and family (and maybe even pets). These people and or animals require your attention and occasionally need your help, sometimes to rescue them from the clutches of some Villain, and sometimes for other reasons. This common Flaw is a Plot Hook that grants you 1 extra point of Resolve at the start of every issue.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796349157577,
+        "modifiedTime": 1796349157577,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Hiding Velum (Secret Identity)",
+      "type": "flaw",
+      "_id": "RHm8bN3KPThecfOZ",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": "<p>This is the iconic version of the Secret Flaw in most comic book superhero settings.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796349157578,
+        "modifiedTime": 1796349157578,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "A Portable Computer",
+      "type": "weapon",
+      "system": {
+        "description": "",
+        "weapon_bonus": 0,
+        "ranged": true,
+        "override_cost": false,
+        "final_cost": 0
+      },
+      "_id": "AKzGmFmrbn5fbdc8",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796349157579,
+        "modifiedTime": 1796349157579,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "folder": "gH7BTDe00mlTUORk",
+      "name": "Science Prodigy: Biotechnology",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/graduate-cap.svg",
+      "system": {
+        "description": "<p>You have a specialization of some kind, often a specific area of knowledge, proficiency, or skill. Your specialization must fall under one of your Abilities or Talents. Make up the specialization and specify which Trait it falls under when you select this Power. For example, you could have Expertise (Agility: Firearms) or Expertise (Technology: Robotics). The same specialization may fall under more than one Trait (for example, a military science specialty could reasonably fall under Academics or Professional). Use this Power's rank in place of the Trait your Expertise falls under whenever your specialization applies. This Power's baseline rank equals the rank of the Ability or Talent it falls under.</p>",
+        "rank": 2,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false,
+          "special_value": null
+        },
+        "cost": 0.5,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "rank_type": "baseline",
+        "shortDescription": "Expertise",
+        "free": false,
+        "connected_ability": "science",
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "range": "self",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796349157580,
+        "modifiedTime": 1796349157580,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "otXSL8wBCZB4aEMj",
+      "sort": 100000,
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "effects": [
+    {
+      "name": "tokenprop",
+      "origin": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "transfer": false,
+      "disabled": false,
+      "_id": "H19o8jiW2AZS8BRF",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.tokenprop.alt_token",
+            "type": "override",
+            "value": {
+              "x": 0.7,
+              "y": 0.7
+            },
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.tokenprop.def_token",
+            "type": "override",
+            "value": {
+              "x": 0.7,
+              "y": 1.4
+            },
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "start": {
+        "time": 1954393227,
+        "combat": "aVnw7US6CRElCJru",
+        "combatant": "PtPYBRzUpOSXNK11",
+        "initiative": 12,
+        "round": 5,
+        "turn": 4
+      },
+      "description": "<p>Define Token Properties to be used by some macros</p><p></p><p>Available properties:</p><ul><li><p>system.tokenprop.alt_token : Format \"{\"x\":&lt;xval&gt;,\"y\":&lt;yval&gt;}\" : &lt;xval&gt; is the width of the token, &lt;yval&gt; is the height of token</p></li><li><p>system.tokenprop.def_token : Format \"{\"x\":&lt;xval&gt;,\"y\":&lt;yval&gt;}\" : &lt;xval&gt; is the width of the token, &lt;yval&gt; is the height of token</p></li></ul>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": 1796355069520,
+        "modifiedTime": 1796355100387,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.ease-of-use-effects.ActiveEffect.Yww0a8cK4jsOnIKW",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "prowlers-and-paragons",
+    "systemVersion": "F.2.1.1.a",
+    "createdTime": 1796349157524,
+    "modifiedTime": 1796355411942,
+    "lastModifiedBy": "6gnxVKImhfQOVGtF",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "superhero-shenanigans",
+      "uuid": "Actor.TSToAIUiroa9UKhz",
+      "coreVersion": "14.368",
+      "systemId": "prowlers-and-paragons",
+      "systemVersion": "F.2.1.1.a"
+    }
+  }
+}

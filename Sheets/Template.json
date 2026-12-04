@@ -1,0 +1,310 @@
+{
+  "name": "Mr. Hero McGoodyTwoShoes",
+  "type": "character",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "health": {
+      "value": 1,
+      "max": 1
+    },
+    "edge": {
+      "value": 2
+    },
+    "biography": {
+      "misc": "",
+      "alias": "",
+      "description": "",
+      "motivation": "",
+      "quote": "",
+      "connections": "",
+      "details": "",
+      "origin": ""
+    },
+    "abilities": {
+      "agility": {
+        "value": 1,
+        "modifier": 0
+      },
+      "intellect": {
+        "value": 1,
+        "modifier": 0
+      },
+      "might": {
+        "value": 1,
+        "modifier": 0
+      },
+      "perception": {
+        "value": 1,
+        "modifier": 0
+      },
+      "toughness": {
+        "value": 1,
+        "modifier": 0
+      },
+      "willpower": {
+        "value": 1,
+        "modifier": 0
+      }
+    },
+    "talents": {
+      "academics": {
+        "value": 1,
+        "modifier": 0
+      },
+      "charm": {
+        "value": 1,
+        "modifier": 0
+      },
+      "command": {
+        "value": 1,
+        "modifier": 0
+      },
+      "covert": {
+        "value": 1,
+        "modifier": 0
+      },
+      "investigation": {
+        "value": 1,
+        "modifier": 0
+      },
+      "medicine": {
+        "value": 1,
+        "modifier": 0
+      },
+      "professional": {
+        "value": 1,
+        "modifier": 0
+      },
+      "science": {
+        "value": 1,
+        "modifier": 0
+      },
+      "streetwise": {
+        "value": 1,
+        "modifier": 0
+      },
+      "survival": {
+        "value": 1,
+        "modifier": 0
+      },
+      "technology": {
+        "value": 1,
+        "modifier": 0
+      },
+      "vehicles": {
+        "value": 1,
+        "modifier": 0
+      }
+    },
+    "package_applied": "",
+    "startingResolveOverride": false,
+    "resolve": {
+      "value": 0,
+      "starting": 0,
+      "derived": 22,
+      "max": 0
+    },
+    "resolveFromOtherSources": 0,
+    "gear": {
+      "misc": ""
+    },
+    "healthOverride": false,
+    "halveHealth": false,
+    "edgeOverride": false,
+    "earnedHeroPoints": 11,
+    "heroPointsOverride": false,
+    "baseHeroPoints": 125,
+    "traitCapOverride": false,
+    "traitCap": 12,
+    "hideActorDetails": "none"
+  },
+  "prototypeToken": {
+    "name": "",
+    "displayName": 30,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "height",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "about-face": {
+        "indicatorDisabled": false,
+        "flipOrRotate": "flip-h",
+        "facingDirection": "right",
+        "rotationOffset": 0
+      }
+    },
+    "randomImg": true,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [],
+  "effects": [
+    {
+      "name": "tokenprop",
+      "origin": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "transfer": false,
+      "disabled": false,
+      "_id": "poUt04Y01y8z0hij",
+      "img": "icons/svg/aura.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.tokenprop.alt_token",
+            "type": "override",
+            "value": {
+              "x": 1,
+              "y": 1
+            },
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.tokenprop.def_token",
+            "type": "override",
+            "value": {
+              "x": 1,
+              "y": 2
+            },
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "start": {
+        "time": 1954393227,
+        "combat": "aVnw7US6CRElCJru",
+        "combatant": "PtPYBRzUpOSXNK11",
+        "initiative": 12,
+        "round": 5,
+        "turn": 4
+      },
+      "description": "<p>Define Token Properties to be used by some macros</p><p></p><p>Available properties:</p><ul><li><p>system.tokenprop.alt_token : Format \"{\"x\":&lt;xval&gt;,\"y\":&lt;yval&gt;}\" : &lt;xval&gt; is the width of the token, &lt;yval&gt; is the height of token</p></li><li><p>system.tokenprop.def_token : Format \"{\"x\":&lt;xval&gt;,\"y\":&lt;yval&gt;}\" : &lt;xval&gt; is the width of the token, &lt;yval&gt; is the height of token</p></li></ul>",
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.1.1.a",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": "Compendium.pandp-ue-compendia.ease-of-use-effects.ActiveEffect.Yww0a8cK4jsOnIKW",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0
+    }
+  ],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "prowlers-and-paragons",
+    "systemVersion": "F.2.1.1.a",
+    "createdTime": 1796354799017,
+    "modifiedTime": 1796354807299,
+    "lastModifiedBy": "6gnxVKImhfQOVGtF",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "superhero-shenanigans",
+      "uuid": "Actor.C2SzLXtClpmygEqx",
+      "coreVersion": "14.368",
+      "systemId": "prowlers-and-paragons",
+      "systemVersion": "F.2.1.1.a"
+    }
+  }
+}

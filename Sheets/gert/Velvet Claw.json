@@ -1,0 +1,669 @@
+{
+  "name": "Velvet Claw",
+  "type": "character",
+  "img": "icons/svg/card-joker.svg",
+  "system": {
+    "health": {
+      "value": 2,
+      "max": 2
+    },
+    "edge": {
+      "value": 6
+    },
+    "biography": {
+      "misc": "",
+      "alias": "Leah Nichols",
+      "description": "<p><span style=\"font-size: 90pt\"><strong>THE GREATEST TO EVER DO IT THE GOAT THE GOAT THE GOAT THE GOAT</strong></span></p>",
+      "motivation": "Idealism",
+      "quote": "*Nukes your planet*",
+      "connections": "",
+      "details": "",
+      "origin": ""
+    },
+    "abilities": {
+      "agility": {
+        "value": 3,
+        "modifier": 0
+      },
+      "intellect": {
+        "value": 3,
+        "modifier": 0
+      },
+      "might": {
+        "value": 1,
+        "modifier": 0
+      },
+      "perception": {
+        "value": 3,
+        "modifier": 0
+      },
+      "toughness": {
+        "value": 1,
+        "modifier": 0
+      },
+      "willpower": {
+        "value": 3,
+        "modifier": 0
+      }
+    },
+    "talents": {
+      "academics": {
+        "value": 1,
+        "modifier": 0
+      },
+      "charm": {
+        "value": 1,
+        "modifier": 0
+      },
+      "command": {
+        "value": 1,
+        "modifier": 0
+      },
+      "covert": {
+        "value": 1,
+        "modifier": 0
+      },
+      "investigation": {
+        "value": 1,
+        "modifier": 0
+      },
+      "medicine": {
+        "value": 1,
+        "modifier": 0
+      },
+      "professional": {
+        "value": 1,
+        "modifier": 0
+      },
+      "science": {
+        "value": 1,
+        "modifier": 0
+      },
+      "streetwise": {
+        "value": 1,
+        "modifier": 0
+      },
+      "survival": {
+        "value": 1,
+        "modifier": 0
+      },
+      "technology": {
+        "value": 2,
+        "modifier": 0
+      },
+      "vehicles": {
+        "value": 2,
+        "modifier": 0
+      }
+    },
+    "package_applied": "superhero",
+    "resolve": {
+      "value": 5,
+      "starting": 5,
+      "max": 0,
+      "derived": 4
+    },
+    "gear": {
+      "misc": ""
+    },
+    "healthOverride": false,
+    "halveHealth": false,
+    "edgeOverride": false,
+    "earnedHeroPoints": 0,
+    "hideActorDetails": "none",
+    "startingResolveOverride": false,
+    "resolveFromOtherSources": 0,
+    "heroPointsOverride": false,
+    "baseHeroPoints": 125,
+    "traitCapOverride": false,
+    "traitCap": 12
+  },
+  "prototypeToken": {
+    "name": "Velvet Claw",
+    "displayName": 30,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "icons/svg/card-joker.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "height",
+      "scaleX": -1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 258.69006752597977,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "resolve"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 1,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": "walk",
+    "flags": {
+      "about-face": {
+        "indicatorDisabled": false,
+        "flipOrRotate": "global",
+        "facingDirection": "global",
+        "rotationOffset": 0,
+        "direction": 348.69006752597977,
+        "prevPos": {
+          "x": 253,
+          "y": 424
+        }
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [
+    {
+      "name": "Enhanced Hearing (Super Senses)",
+      "type": "procon",
+      "img": "modules/pandp-ue-compendia/img/svg/third-eye.svg",
+      "system": {
+        "description": "<p>You can detect extremely faint, distant, or muffled sounds impossible for ordinary humans to hear by making a Perception roll at a threshold of 4 or higher, as determined by the GM depending on the circumstances. Additionally, you can hear infrasound and ultrasound.</p>",
+        "cost_per_rank": 0,
+        "cost_flat": 1,
+        "kind": "pro"
+      },
+      "effects": [],
+      "folder": "SFNO1gNXLov8cmOU",
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793556727765,
+        "modifiedTime": 1793556727765,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-pros.Item.6J1Z1btpuENZa9wS",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "02nwHuuFzxRgxCxB",
+      "sort": 0
+    },
+    {
+      "name": "Wanted",
+      "type": "flaw",
+      "system": {
+        "description": ""
+      },
+      "_id": "wBriZnRfWQQT5JGU",
+      "img": "icons/svg/item-bag.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793556727765,
+        "modifiedTime": 1793556727765,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Cybernetic Implants",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/stone-block.svg",
+      "system": {
+        "description": "<p>You can increase your density. While dense, you can substitute your current Density rank for your Might and Toughness, and you gain Armor at that rank as well. If you already have any of these Traits at an equal or greater rank, use their ranks + 1d instead. You also become heavier when using this Power: at rank 3d or higher, your weight rank equals your current Density rank. Most ordinary floors will have trouble supporting your weight much past 6d Density.</p>",
+        "rank": 10,
+        "baseline_scaling_options": {},
+        "cost": 1,
+        "toggleable": true,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {},
+        "temporary": false,
+        "rank_type": "power",
+        "range": "self",
+        "shortDescription": "Density",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [
+        {
+          "name": "New Active Effect",
+          "origin": "Actor.vlQFk2giyhpsnkLq.Item.HxINTbC711Z1xatt",
+          "duration": {
+            "value": 1,
+            "units": "rounds",
+            "expiry": "turnStart",
+            "expired": false
+          },
+          "transfer": true,
+          "disabled": true,
+          "_id": "f9ADFiyw7YKvbuoL",
+          "img": "icons/svg/aura.svg",
+          "type": "base",
+          "system": {
+            "changes": [
+              {
+                "key": "system.abilities.might.value",
+                "type": "override",
+                "value": 10,
+                "phase": "initial",
+                "priority": null
+              },
+              {
+                "key": "system.abilities.toughness.value",
+                "type": "override",
+                "value": 10,
+                "phase": "initial",
+                "priority": null
+              }
+            ]
+          },
+          "start": null,
+          "description": "",
+          "tint": "#ffffff",
+          "statuses": [],
+          "showIcon": 1,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.368",
+            "systemId": "prowlers-and-paragons",
+            "systemVersion": "F.2.1.0.a",
+            "createdTime": 1793557212030,
+            "modifiedTime": 1795892862226,
+            "lastModifiedBy": "6gnxVKImhfQOVGtF",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        }
+      ],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793556997574,
+        "modifiedTime": 1793557542085,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.n98R07HADePqkdu8",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "HxINTbC711Z1xatt",
+      "sort": 3600000
+    },
+    {
+      "folder": "gH7BTDe00mlTUORk",
+      "name": "Claws",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/punch-blast.svg",
+      "system": {
+        "description": "<h3><span style=\"color: rgb(255, 0, 0)\"><strong>!!WARNING!!</strong></span> : If using Strike with baseline @UUID[Compendium.pandp-ue-compendia.pandp-ue-powers.Item.Ol0iWBaYjFwUuS8o], you have to manually track the rank of Martial Arts by checking the \"Special Base Value\" toggle in Attributes.</h3><p>You have some kind of damaging close combat attack like claws, energized fists, or a unique melee weapon. You can use this Power to both perform and defend yourself against close combat attacks. You must specify the kind of damage inflicted when you buy this Power (unless you apply the Weapons Con discussed below). Occasionally, a more descriptive term may be used when the Power inflicts physical damage. For example, Strike (Bite) or Strike (Claws) may be used in place of Strike (Physical). This is purely for flavor and has no mechanical effect.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "baseline",
+        "source": "super",
+        "range": "touch",
+        "shortDescription": "Strike",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "might",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793557026914,
+        "modifiedTime": 1793557032083,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.Sh1UmeLZaWnFBWqG",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "ca3c0gfoTWxQzFjr",
+      "sort": 50000
+    },
+    {
+      "folder": "gH7BTDe00mlTUORk",
+      "name": "Running",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/run.svg",
+      "system": {
+        "description": "<p>This Travel Power lets you run faster than normal. This can also represent rolling on wheels, skating, or even bouncing like a ball. This Power's 3d baseline rank reflects standard human running speed.</p>",
+        "rank": 1,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": true,
+          "special_value": 3
+        },
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "baseline",
+        "range": "self",
+        "shortDescription": "Running",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "agility",
+        "source": "magic",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793557280932,
+        "modifiedTime": 1793557370595,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.oBnNizUplLKY09MC",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "r5sbrqf8SE3Ccd3S",
+      "sort": 0
+    },
+    {
+      "folder": "gH7BTDe00mlTUORk",
+      "name": "Leaping",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/jump-across.svg",
+      "system": {
+        "description": "<p>This Travel Power lets you jump incredible distances, as shown on the Leaping table. Subtract 1d from your Power rank to determine how high you can jump straight up. Leaping can be used to travel long distances like any other Travel Power. This Power works best outdoors because it requires overhead clearance. As a result, your Leaping rank is capped at your Agility when making movement rolls indoors. Last, you can also use Leaping as an active defense against falling damage.</p><table><tbody><tr><td><p><span style=\"font-size: large\"><strong>Rank</strong></span></p></td><td data-colwidth=\"86\"><p><span style=\"font-size: large\"><strong>Jump</strong></span></p></td><td data-colwidth=\"407\"><p><span style=\"font-size: large\"><strong>Rank</strong></span></p></td><td data-colwidth=\"76\"><p><span style=\"font-size: large\"><strong>Jump</strong></span></p></td></tr><tr><td><p><strong>1d</strong></p></td><td data-colwidth=\"86\"><p>5 ft</p></td><td data-colwidth=\"407\"><p><strong>13d</strong></p></td><td data-colwidth=\"76\"><p>10 miles</p></td></tr><tr><td><p><strong>2d</strong></p></td><td data-colwidth=\"86\"><p>10 ft</p></td><td data-colwidth=\"407\"><p><strong>14d</strong></p></td><td data-colwidth=\"76\"><p>25 miles</p></td></tr><tr><td><p><strong>3d</strong></p></td><td data-colwidth=\"86\"><p>25 ft</p></td><td data-colwidth=\"407\"><p><strong>15d</strong></p></td><td data-colwidth=\"76\"><p>50 miles</p></td></tr><tr><td><p><strong>4d</strong></p></td><td data-colwidth=\"86\"><p>50 ft</p></td><td data-colwidth=\"407\"><p><strong>16d</strong></p></td><td data-colwidth=\"76\"><p>100 miles</p></td></tr><tr><td><p><strong>5d</strong></p></td><td data-colwidth=\"86\"><p>100 ft</p></td><td data-colwidth=\"407\"><p><strong>17d</strong></p></td><td data-colwidth=\"76\"><p>250 miles</p></td></tr><tr><td><p><strong>6d</strong></p></td><td data-colwidth=\"86\"><p>250 ft</p></td><td data-colwidth=\"407\"><p><strong>18d</strong></p></td><td data-colwidth=\"76\"><p>500 miles</p></td></tr><tr><td><p><strong>7d</strong></p></td><td data-colwidth=\"86\"><p>500 ft</p></td><td data-colwidth=\"407\"><p><strong>19d</strong></p></td><td data-colwidth=\"76\"><p>1,000 miles</p></td></tr><tr><td><p><strong>8d</strong></p></td><td data-colwidth=\"86\"><p>1,000 ft</p></td><td data-colwidth=\"407\"><p><strong>20d</strong></p></td><td data-colwidth=\"76\"><p>2,500 miles</p></td></tr><tr><td><p><strong>9d</strong></p></td><td data-colwidth=\"86\"><p>2,500 ft</p></td><td data-colwidth=\"407\"><p><strong>21d</strong></p></td><td data-colwidth=\"76\"><p>5,000 miles</p></td></tr><tr><td><p><strong>10d</strong></p></td><td data-colwidth=\"86\"><p>1 mile</p></td><td data-colwidth=\"407\"><p><strong>22d</strong></p></td><td data-colwidth=\"76\"><p>Planetary</p></td></tr><tr><td><p><strong>11d</strong></p></td><td data-colwidth=\"86\"><p>2 miles</p></td><td data-colwidth=\"407\"><p><strong>23d</strong></p></td><td data-colwidth=\"76\"><p>Orbital</p></td></tr><tr><td><p><strong>12d</strong></p></td><td data-colwidth=\"86\"><p>5 miles</p></td><td data-colwidth=\"407\"><p><strong>24d</strong></p></td><td data-colwidth=\"76\"><p>Lunar</p></td></tr></tbody></table>",
+        "rank": 1,
+        "baseline_scaling_options": {
+          "half_rank": true,
+          "special": false
+        },
+        "cost": 1,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "baseline",
+        "shortDescription": "Leaping",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "might",
+        "source": "magic",
+        "range": "self",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793557295603,
+        "modifiedTime": 1793557362370,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.h9QmidsXfj95HhrX",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "AyYECPbVrFWk1P8a",
+      "sort": 300000
+    },
+    {
+      "folder": "d6IiJmmpfjkyrBQl",
+      "name": "Wall Crawling",
+      "type": "power",
+      "img": "modules/pandp-ue-compendia/img/svg/spider-face.svg",
+      "system": {
+        "description": "<p>You can stick to walls and ceilings and can move along them at your normal speed. If your Power rank is lower than your Might, use your Power rank to determine how much weight you can carry while wall-crawling. You might need to make a Wall-Crawling roll to stick to unusually slick or slippery surfaces.</p>",
+        "rank": 2,
+        "baseline_scaling_options": {
+          "half_rank": false,
+          "special": false
+        },
+        "cost": 0.5,
+        "toggleable": false,
+        "toggleActive": false,
+        "hasCharges": false,
+        "charges": {
+          "value": null,
+          "max": null
+        },
+        "temporary": false,
+        "rank_type": "power",
+        "shortDescription": "Wall Crawling",
+        "free": false,
+        "override_cost": false,
+        "final_cost": 0,
+        "connected_ability": "agility",
+        "source": "magic",
+        "range": "self",
+        "ignore_for_resolve": false,
+        "do_not_automate": false
+      },
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1793557381254,
+        "modifiedTime": 1793557395687,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": "Compendium.pandp-ue-compendia.pandp-ue-powers.Item.QL9XHhlNKit1Npb1",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "khs7GSTZqyLWSgja": 3,
+        "6gnxVKImhfQOVGtF": 3
+      },
+      "_id": "qEQwODZGbtr5vMWk",
+      "sort": 0
+    }
+  ],
+  "effects": [
+    {
+      "name": "Asleep",
+      "img": "icons/svg/sleep.svg",
+      "statuses": [
+        "sleep"
+      ],
+      "showIcon": 2,
+      "_id": "1KXOUolJJCmDlpbU",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "disabled": false,
+      "start": {
+        "time": 1954404039,
+        "combat": null,
+        "combatant": null,
+        "initiative": null,
+        "round": null,
+        "turn": null
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "prowlers-and-paragons",
+        "systemVersion": "F.2.0.2.a",
+        "createdTime": 1794765317979,
+        "modifiedTime": 1794765317979,
+        "lastModifiedBy": "6gnxVKImhfQOVGtF",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "folder": "G3rhJHxzcs7jPZIV",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "prowlers-and-paragons",
+    "systemVersion": "F.2.1.0.a",
+    "createdTime": 1793556727765,
+    "modifiedTime": 1795544767756,
+    "lastModifiedBy": "6gnxVKImhfQOVGtF",
+    "compendiumSource": null,
+    "duplicateSource": "Actor.ZiAVjQukvmvElbWY",
+    "exportSource": {
+      "worldId": "superhero-shenanigans",
+      "uuid": "Actor.vlQFk2giyhpsnkLq",
+      "coreVersion": "14.368",
+      "systemId": "prowlers-and-paragons",
+      "systemVersion": "F.2.1.1.a"
+    }
+  }
+}
